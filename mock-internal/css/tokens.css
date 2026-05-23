@@ -1,0 +1,42 @@
+/* Quivow mock — design tokens (자체안) */
+:root {
+  --font-sans: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --bg: #f4f7f6;
+  --bg-elevated: #ffffff;
+  --text: #1a2421;
+  --text-muted: #5c6b66;
+  --primary: #2d8c7a;
+  --primary-soft: #e8f5f1;
+  --accent: #6baed6;
+  --border: #d8e4df;
+  --danger-soft: #8b7355;
+  --danger-bg: #f5f0e8;
+  --hero-opacity: 0.35;
+  --shadow: 0 8px 24px rgba(26, 36, 33, 0.08);
+  --phone-w: 390px;
+  --phone-h: 844px;
+}
+
+[data-theme="dark"] {
+  --bg: #121816;
+  --bg-elevated: #1c2421;
+  --text: #e8f0ec;
+  --text-muted: #9aaba4;
+  --primary: #4db89e;
+  --primary-soft: #1e332c;
+  --accent: #7ec8e8;
+  --border: #2d3a35;
+  --danger-soft: #c4a574;
+  --danger-bg: #2a241c;
+  --hero-opacity: 0.5;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "locale": "ko",
+  "items": [
+    {
+      "id": "walk",
+      "label": "10분 산책하기",
+      "description": "가벼운 움직임으로 기분을 전환해 보세요."
+    },
+    {
+      "id": "water",
+      "label": "물 한 잔 마시기",
+      "description": "잠깐 멈추고 몸을 챙겨 보세요."
+    },
+    {
+      "id": "breathe",
+      "label": "호흡 1분",
+      "description": "천천히 들이쉬고 내쉬어 보세요."
+    },
+    {
+      "id": "journal",
+      "label": "한 줄 기록",
+      "description": "지금 느낌을 짧게 적어 보세요."
+    }
+  ]
+}

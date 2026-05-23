@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quivow — 자체 목업 (mock-internal)</title>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/clean-self.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="mock-shell">
+    <aside class="mock-sidebar" data-theme-target>
+      <h1>Quivow 자체안</h1>
+      <p>목업 전용 · PRD S0~S9 · 라이트/다크</p>
+      <nav class="mock-nav" id="screenNav" aria-label="화면 선택"></nav>
+      <div class="mock-toolbar">
+        <label>
+          <input type="checkbox" id="themeToggle" />
+          다크 모드
+        </label>
+        <label>
+          <input type="checkbox" id="loadingToggle" />
+          로딩 상태
+        </label>
+        <label>
+          <input type="checkbox" id="errorToggle" />
+          오류 배너
+        </label>
+      </div>
+      <div class="clean-self-stage-demo" data-theme-target>
+        <label for="daySlider">진행 일수 (독소 배출 데모)</label>
+        <input type="range" id="daySlider" min="0" max="42" value="12" />
+        <span id="daySliderVal" style="font-size:0.8rem;color:var(--primary)">D+12</span>
+      </div>
+      <p style="font-size:0.7rem;color:var(--text-muted);margin-top:var(--space-4)">
+        Stitch안: <a href="../docs/design/stitch-track.md">docs/design/stitch-track.md</a>
+      </p>
+    </aside>
+    <main class="mock-stage">
+      <div class="phone" id="phone" data-theme-target>
+        <header class="phone-header">
+          <span class="title" id="phoneTitle">홈</span>
+          <span class="badge" id="phoneBadge">S2 · active</span>
+        </header>
+        <div class="phone-body" id="phoneBody"></div>
+        <nav class="phone-tabbar" id="phoneTabbar" aria-label="앱 탭"></nav>
+      </div>
+    </main>
+  </div>
+  <script src="js/clean-self-visual.js"></script>
+  <script src="js/screens.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,341 @@
+﻿{
+  "ok": true,
+  "data": {
+    "kind": "variants",
+    "projectId": "3628080733028082068",
+    "selectedScreenIds": [
+      "dce4dae5ab614c3fa80badd8ea9204a6"
+    ],
+    "count": 1,
+    "messages": [
+      "I've created a dark mode variant of the home screen as requested.\n\n### Design Updates:\n- **Atmospheric Palette**: Transitioned to a deep charcoal background (#1a2220) to reduce eye strain while maintaining a premium, therapeutic feel.\n- **Teal Accents**: Switched to a more vibrant teal (#4db89e) for primary actions and labels to ensure crisp contrast and visual hierarchy against the dark base.\n- **Consistent Layout**: Retained the exact structure, Korean labels, and toxin-drain silhouette visualization from the original design to ensure continuity in the user experience.\n- **Comfortable Contrast**: Carefully balanced the surface containers and text weights to avoid pure black, resulting in a softer, more sophisticated dark theme.\n\nThe design system has also been updated to [Design_System] to support future dark mode iterations."
+    ],
+    "items": [
+      {
+        "id": "e9d4d51d075c4698b84d854fcec5a0d6",
+        "screenId": "e9d4d51d075c4698b84d854fcec5a0d6",
+        "projectId": "3628080733028082068",
+        "title": "湲덉＜ ???붾㈃ - ?ㅽ겕 紐⑤뱶",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugFYJnlYvACndCN3AckeF753PIknWXC7tsHqycRE0aayQM9o7ElqhSPpBT4kmjnSmZFz-kUsR9YJJPxvIAIeyo94suCQ9l91d-JHcRkMoVSz3yt3Q3dq9kjdKcpkip0o1hxgk7QS81dVY9PatPXIRe91U7RAM6VUXD2dxFeuXmH4XHWdTPGWs1jJFR81xgsyD1I1qwU7459V1miBnb_wlOdpeZqFeqbMwAWbcKJrtlYF-TPK9ZjatsbcCc",
+        "data": {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Tranquil Path Dark Mode",
+              "styleGuidelines": "## Brand & Style\n\nThe design system is centered on a \"Therapeutic Calm\" philosophy, specifically engineered for wellness and mindfulness applications. The aesthetic prioritizes eye comfort and cognitive ease, utilizing a deep, non-pure black charcoal foundation to reduce visual fatigue during evening or low-light usage.\n\nThe style is a blend of **Minimalism** and **Modern Corporate**, focusing on generous whitespace (or \"dark space\") and a limited, purposeful color palette. Every element is designed to feel grounded and intentional, evoking a sense of stability, professional care, and premium quality. The primary interaction model is smooth and rhythmic, avoiding jarring transitions to maintain a meditative user flow.\n\n## Layout & Spacing\n\nThis design system follows a **Fixed-Fluid Hybrid** grid model. On desktop, content is constrained to a 1280px max-width container, while on smaller screens, the layout becomes fluid with 20px side margins.\n\nThe spacing rhythm is built on an **8px linear scale**. To maintain the \"Tranquil\" atmosphere, use generous vertical padding between sections (usually 64px or 80px) to prevent the UI from feeling cluttered. Alignment should be strictly adhered to, creating a clear vertical axis that guides the eye naturally down the page.\n\n## Elevation & Depth\n\nIn this dark-mode environment, depth is communicated through **Tonal Layering** rather than traditional drop shadows.\n\n- **Level 0 (Base):** #1a2220 (The deepest layer).\n- **Level 1 (Cards/Containers):** #232d2b (A slightly lighter charcoal/teal tint).\n- **Level 2 (Modals/Overlays):** #2c3b38 (The secondary brand color).\n\nFor interactive elements, use **Ambient Teal Glows** instead of black shadows. A low-opacity, highly diffused glow using the primary color (#4db89e at 10-15% opacity) can be applied to active buttons or selected cards to give them a \"pulsing\" or \"energized\" feel without breaking the calm atmosphere.\n\n## Components\n\n- **Buttons:** Primary buttons use a solid #4db89e fill with dark text (#1a2220) for maximum contrast. Secondary buttons use a #2c3b38 fill with teal text.\n- **Input Fields:** Use a #232d2b background with a subtle 1px border in #3a4a46. On focus, the border transitions to the primary teal with a soft outer glow.\n- **Cards:** Cards should not have visible borders. Use the tonal elevation (Level 1) to separate them from the background.\n- **Chips/Badges:** Use a semi-transparent version of the primary color (15% opacity) with solid teal text for a refined, glass-like appearance.\n- **Lists:** Maintain high vertical padding (16px - 20px) between list items. Use subtle dividers in #2c3b38 or simply use whitespace to define rows.\n- **Progress Bars:** Utilize the primary teal against a #2c3b38 track. The \"glow\" effect is highly encouraged for progress indicators to symbolize growth and vitality.",
+              "theme": {
+                "bodyFont": "NOTO_SANS",
+                "bodyFontFamily": "Noto Sans",
+                "colorMode": "DARK",
+                "colorVariant": "FIDELITY",
+                "customColor": "#4db89e",
+                "designMd": "---\nname: Tranquil Path Dark Mode\ncolors:\n  surface: '#0d1513'\n  surface-dim: '#0d1513'\n  surface-bright: '#333b39'\n  surface-container-lowest: '#08100e'\n  surface-container-low: '#151d1b'\n  surface-container: '#19211f'\n  surface-container-high: '#242c29'\n  surface-container-highest: '#2e3634'\n  on-surface: '#dce4e1'\n  on-surface-variant: '#bdc9c4'\n  inverse-surface: '#dce4e1'\n  inverse-on-surface: '#2a3230'\n  outline: '#87938e'\n  outline-variant: '#3d4945'\n  surface-tint: '#70d9bd'\n  primary: '#70d9bd'\n  on-primary: '#00382d'\n  primary-container: '#4db89e'\n  on-primary-container: '#004538'\n  inverse-primary: '#006b58'\n  secondary: '#b9cac6'\n  on-secondary: '#243330'\n  secondary-container: '#3d4c49'\n  on-secondary-container: '#abbcb8'\n  tertiary: '#87d5c4'\n  on-tertiary: '#00382f'\n  tertiary-container: '#66b4a4'\n  on-tertiary-container: '#00443a'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#8df6d9'\n  primary-fixed-dim: '#70d9bd'\n  on-primary-fixed: '#002019'\n  on-primary-fixed-variant: '#005142'\n  secondary-fixed: '#d5e6e1'\n  secondary-fixed-dim: '#b9cac6'\n  on-secondary-fixed: '#0f1e1c'\n  on-secondary-fixed-variant: '#3b4a47'\n  tertiary-fixed: '#a3f1e0'\n  tertiary-fixed-dim: '#87d5c4'\n  on-tertiary-fixed: '#00201b'\n  on-tertiary-fixed-variant: '#005045'\n  background: '#0d1513'\n  on-background: '#dce4e1'\n  surface-variant: '#2e3634'\ntypography:\n  display-lg:\n    fontFamily: Noto Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  display-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 36px\n    fontWeight: '700'\n    lineHeight: 44px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n  headline-md-mobile:\n    fontFamily: Noto Sans\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n  title-lg:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.04em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  container-max: 1280px\n  gutter-desktop: 24px\n  gutter-mobile: 16px\n  margin-desktop: 48px\n  margin-mobile: 20px\n---\n\n## Brand & Style\n\nThe design system is centered on a \"Therapeutic Calm\" philosophy, specifically engineered for wellness and mindfulness applications. The aesthetic prioritizes eye comfort and cognitive ease, utilizing a deep, non-pure black charcoal foundation to reduce visual fatigue during evening or low-light usage.\n\nThe style is a blend of **Minimalism** and **Modern Corporate**, focusing on generous whitespace (or \"dark space\") and a limited, purposeful color palette. Every element is designed to feel grounded and intentional, evoking a sense of stability, professional care, and premium quality. The primary interaction model is smooth and rhythmic, avoiding jarring transitions to maintain a meditative user flow.\n\n## Colors\n\nThis design system utilizes a sophisticated dark-mode palette that avoids high-frequency contrast in favor of \"Soft-High Contrast.\"\n\n- **Primary (#4db89e):** A vibrant teal used exclusively for primary actions, progress indicators, and key brand moments. It is the \"guiding light\" of the interface.\n- **Secondary (#2c3b38):** A muted, deep sage-charcoal used for surface elevations and container backgrounds to differentiate from the base canvas.\n- **Tertiary (#84d2c1):** A desaturated mint used for subtle accents, inactive states, or decorative elements.\n- **Neutral (#1a2220):** The base canvas color. It is a warm, deep charcoal that provides a restful backdrop for the teal accents.\n\nText colors should transition from a soft off-white (#e0e6e4) for high-emphasis body text to a mid-tone gray-green (#8a9995) for secondary information.\n\n## Typography\n\nThe design system exclusively uses **Noto Sans** to maintain an international, clean, and highly legible aesthetic. The typographic scale is optimized for readability against dark backgrounds, employing slightly increased line heights to prevent text \"clumping.\"\n\n- **Headlines:** Use Bold or Semi-Bold weights with tighter tracking to create an authoritative but approachable hierarchy.\n- **Body Text:** Always set in Regular weight. For long-form therapeutic content, `body-lg` is preferred to ensure a comfortable reading pace.\n- **Labels:** Set in Medium weight with slightly increased letter spacing for clarity in small-scale utility UI.\n\n## Layout & Spacing\n\nThis design system follows a **Fixed-Fluid Hybrid** grid model. On desktop, content is constrained to a 1280px max-width container, while on smaller screens, the layout becomes fluid with 20px side margins.\n\nThe spacing rhythm is built on an **8px linear scale**. To maintain the \"Tranquil\" atmosphere, use generous vertical padding between sections (usually 64px or 80px) to prevent the UI from feeling cluttered. Alignment should be strictly adhered to, creating a clear vertical axis that guides the eye naturally down the page.\n\n## Elevation & Depth\n\nIn this dark-mode environment, depth is communicated through **Tonal Layering** rather than traditional drop shadows.\n\n- **Level 0 (Base):** #1a2220 (The deepest layer).\n- **Level 1 (Cards/Containers):** #232d2b (A slightly lighter charcoal/teal tint).\n- **Level 2 (Modals/Overlays):** #2c3b38 (The secondary brand color).\n\nFor interactive elements, use **Ambient Teal Glows** instead of black shadows. A low-opacity, highly diffused glow using the primary color (#4db89e at 10-15% opacity) can be applied to active buttons or selected cards to give them a \"pulsing\" or \"energized\" feel without breaking the calm atmosphere.\n\n## Shapes\n\nThe shape language is organic and approachable. The system uses a **Rounded (Level 2)** standard to eliminate sharp edges, which can subconsciously trigger a \"harsh\" emotional response.\n\n- **Standard Components:** 0.5rem (8px) corner radius.\n- **Large Containers/Cards:** 1rem (16px) corner radius.\n- **Feature Elements:** 1.5rem (24px) corner radius for high-level sections or banners.\n\nButtons and input fields should maintain consistent 8px rounding to feel substantial and \"soft\" to the touch.\n\n## Components\n\n- **Buttons:** Primary buttons use a solid #4db89e fill with dark text (#1a2220) for maximum contrast. Secondary buttons use a #2c3b38 fill with teal text.\n- **Input Fields:** Use a #232d2b background with a subtle 1px border in #3a4a46. On focus, the border transitions to the primary teal with a soft outer glow.\n- **Cards:** Cards should not have visible borders. Use the tonal elevation (Level 1) to separate them from the background.\n- **Chips/Badges:** Use a semi-transparent version of the primary color (15% opacity) with solid teal text for a refined, glass-like appearance.\n- **Lists:** Maintain high vertical padding (16px - 20px) between list items. Use subtle dividers in #2c3b38 or simply use whitespace to define rows.\n- **Progress Bars:** Utilize the primary teal against a #2c3b38 track. The \"glow\" effect is highly encouraged for progress indicators to symbolize growth and vitality.",
+                "font": "NOTO_SANS",
+                "headlineFont": "NOTO_SANS",
+                "headlineFontFamily": "Noto Sans",
+                "labelFont": "NOTO_SANS",
+                "labelFontFamily": "Noto Sans",
+                "namedColors": {
+                  "background": "#0d1513",
+                  "error": "#ffb4ab",
+                  "error_container": "#93000a",
+                  "inverse_on_surface": "#2a3230",
+                  "inverse_primary": "#006b58",
+                  "inverse_surface": "#dce4e1",
+                  "on_background": "#dce4e1",
+                  "on_error": "#690005",
+                  "on_error_container": "#ffdad6",
+                  "on_primary": "#00382d",
+                  "on_primary_container": "#004538",
+                  "on_primary_fixed": "#002019",
+                  "on_primary_fixed_variant": "#005142",
+                  "on_secondary": "#243330",
+                  "on_secondary_container": "#abbcb8",
+                  "on_secondary_fixed": "#0f1e1c",
+                  "on_secondary_fixed_variant": "#3b4a47",
+                  "on_surface": "#dce4e1",
+                  "on_surface_variant": "#bdc9c4",
+                  "on_tertiary": "#00382f",
+                  "on_tertiary_container": "#00443a",
+                  "on_tertiary_fixed": "#00201b",
+                  "on_tertiary_fixed_variant": "#005045",
+                  "outline": "#87938e",
+                  "outline_variant": "#3d4945",
+                  "primary": "#70d9bd",
+                  "primary_container": "#4db89e",
+                  "primary_fixed": "#8df6d9",
+                  "primary_fixed_dim": "#70d9bd",
+                  "secondary": "#b9cac6",
+                  "secondary_container": "#3d4c49",
+                  "secondary_fixed": "#d5e6e1",
+                  "secondary_fixed_dim": "#b9cac6",
+                  "surface": "#0d1513",
+                  "surface_bright": "#333b39",
+                  "surface_container": "#19211f",
+                  "surface_container_high": "#242c29",
+                  "surface_container_highest": "#2e3634",
+                  "surface_container_low": "#151d1b",
+                  "surface_container_lowest": "#08100e",
+                  "surface_dim": "#0d1513",
+                  "surface_tint": "#70d9bd",
+                  "surface_variant": "#2e3634",
+                  "tertiary": "#87d5c4",
+                  "tertiary_container": "#66b4a4",
+                  "tertiary_fixed": "#a3f1e0",
+                  "tertiary_fixed_dim": "#87d5c4"
+                },
+                "overrideNeutralColor": "#1a2220",
+                "overridePrimaryColor": "#4db89e",
+                "overrideSecondaryColor": "#2c3b38",
+                "overrideTertiaryColor": "#84d2c1",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "base": "8px",
+                  "container-max": "1280px",
+                  "gutter-desktop": "24px",
+                  "gutter-mobile": "16px",
+                  "margin-desktop": "48px",
+                  "margin-mobile": "20px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "display-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "48px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "56px"
+                  },
+                  "display-lg-mobile": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "36px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "44px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "32px",
+                    "fontWeight": "600",
+                    "lineHeight": "40px"
+                  },
+                  "headline-md-mobile": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "28px",
+                    "fontWeight": "600",
+                    "lineHeight": "36px"
+                  },
+                  "label-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.01em",
+                    "lineHeight": "20px"
+                  },
+                  "label-sm": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.04em",
+                    "lineHeight": "16px"
+                  },
+                  "title-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "20px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px"
+                  }
+                }
+              }
+            },
+            "name": "assets/8d03bb475d494d208bb0c2b2b91d3639",
+            "version": "1"
+          },
+          "deviceType": "MOBILE",
+          "generatedBy": "figaro_agent",
+          "height": "2244",
+          "htmlCode": {
+            "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2Y2OWQzNzczNmNjYzQxNjViMGQzNDgxMGQ4Y2Q1ZGUzEgsSBxDDmojUnh8YAZIBIwoKcHJvamVjdF9pZBIVQhMzNjI4MDgwNzMzMDI4MDgyMDY4&filename=&opi=96797242",
+            "mimeType": "text/html",
+            "name": "projects/3628080733028082068/files/355497d2b08f416caf8d4c26260e9dea"
+          },
+          "id": "e9d4d51d075c4698b84d854fcec5a0d6",
+          "name": "projects/3628080733028082068/screens/e9d4d51d075c4698b84d854fcec5a0d6",
+          "prompt": "Generate a dark mode version of {{DATA:SCREEN:SCREEN_30}}.\nBackground: Deep charcoal #1a2220.\nPrimary colors: Teal #4db89e.\nMaintain the exact same layout and content as {{DATA:SCREEN:SCREEN_30}}:\n1. Top Bar: '怨좎슂???ъ젙' and notification icon.\n2. Hero: Centered gender-neutral silhouette using {{DATA:IMAGE:IMAGE_26}}. This image has a light background, so place it in a container that blends well or request it to be adapted for dark mode if possible (though I will use the existing asset for fidelity).\n3. Badge: '?낆냼 諛곗텧' (Toxin Release).\n4. Stats: 'D+12' and '30???⑥븯?듬땲??.\n5. Quote: '\"媛??留묒? ?뺤떊?쇰줈 留욎씠?섎뒗 ?ㅻ뒛???뱀떊??媛???꾨쫫?ㅼ슫 ?좊Ъ?낅땲??\"'\n6. Primary Button: '?ㅻ뒛??泥댄겕???꾨즺' (Checked in).\n7. Secondary Button: '?ㅽ뙣 湲곕줉' (Record Failure).\n8. Bottom Nav: '??, '?댁젙??, '湲곕줉', '?ㅼ젙'.\nEnsure comfortable contrast for dark mode. No pure black. Use the design system {{DATA:DESIGN_SYSTEM:DESIGN_SYSTEM_32}}.\n## Available Images\nYou MUST include the following images in this design. You must reference them\nby putting their exact placeholder IDs in `src` attributes or CSS\n`background-image` rules. Do NOT use external URLs or generate new\nplaceholders. Preserve these IDs exactly as written. Read each image's\nDescription to understand its subject, intended section, and visual role.\n\n- {{DATA:IMAGE:IMAGE_26}}\n  Description: A minimalist, gender-neutral human silhouette centered on a soft, off-white background. The body is partially filled with a gradient representing purification: the upper torso contains a murky, desaturated purple-brown-green gradient with subtle vein-like textures and tiny bubbles. This transitions into a clear, calm teal and mint green toward the legs and feet. A very soft, ethereal stream of murky color 'drips' or flows out from under the feet. High-quality digital art, wellness and medical-therapeutic aesthetic, clean lines, tranquil and hopeful mood. No horror elements.\n  Dimensions: 1024x1024\n  Aspect Ratio: 1.00\n",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "DESIGN",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugFYJnlYvACndCN3AckeF753PIknWXC7tsHqycRE0aayQM9o7ElqhSPpBT4kmjnSmZFz-kUsR9YJJPxvIAIeyo94suCQ9l91d-JHcRkMoVSz3yt3Q3dq9kjdKcpkip0o1hxgk7QS81dVY9PatPXIRe91U7RAM6VUXD2dxFeuXmH4XHWdTPGWs1jJFR81xgsyD1I1qwU7459V1miBnb_wlOdpeZqFeqbMwAWbcKJrtlYF-TPK9ZjatsbcCc",
+            "name": "projects/3628080733028082068/files/4432463ec92244699c1f48e8c2053524"
+          },
+          "theme": {
+            "bodyFont": "NOTO_SANS",
+            "bodyFontFamily": "Noto Sans",
+            "colorMode": "DARK",
+            "colorVariant": "FIDELITY",
+            "customColor": "#4db89e",
+            "designMd": "---\nname: Tranquil Path Dark Mode\ncolors:\n  surface: '#0d1513'\n  surface-dim: '#0d1513'\n  surface-bright: '#333b39'\n  surface-container-lowest: '#08100e'\n  surface-container-low: '#151d1b'\n  surface-container: '#19211f'\n  surface-container-high: '#242c29'\n  surface-container-highest: '#2e3634'\n  on-surface: '#dce4e1'\n  on-surface-variant: '#bdc9c4'\n  inverse-surface: '#dce4e1'\n  inverse-on-surface: '#2a3230'\n  outline: '#87938e'\n  outline-variant: '#3d4945'\n  surface-tint: '#70d9bd'\n  primary: '#70d9bd'\n  on-primary: '#00382d'\n  primary-container: '#4db89e'\n  on-primary-container: '#004538'\n  inverse-primary: '#006b58'\n  secondary: '#b9cac6'\n  on-secondary: '#243330'\n  secondary-container: '#3d4c49'\n  on-secondary-container: '#abbcb8'\n  tertiary: '#87d5c4'\n  on-tertiary: '#00382f'\n  tertiary-container: '#66b4a4'\n  on-tertiary-container: '#00443a'\n  error: '#ffb4ab'\n  on-error: '#690005'\n  error-container: '#93000a'\n  on-error-container: '#ffdad6'\n  primary-fixed: '#8df6d9'\n  primary-fixed-dim: '#70d9bd'\n  on-primary-fixed: '#002019'\n  on-primary-fixed-variant: '#005142'\n  secondary-fixed: '#d5e6e1'\n  secondary-fixed-dim: '#b9cac6'\n  on-secondary-fixed: '#0f1e1c'\n  on-secondary-fixed-variant: '#3b4a47'\n  tertiary-fixed: '#a3f1e0'\n  tertiary-fixed-dim: '#87d5c4'\n  on-tertiary-fixed: '#00201b'\n  on-tertiary-fixed-variant: '#005045'\n  background: '#0d1513'\n  on-background: '#dce4e1'\n  surface-variant: '#2e3634'\ntypography:\n  display-lg:\n    fontFamily: Noto Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  display-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 36px\n    fontWeight: '700'\n    lineHeight: 44px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n  headline-md-mobile:\n    fontFamily: Noto Sans\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n  title-lg:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.04em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  container-max: 1280px\n  gutter-desktop: 24px\n  gutter-mobile: 16px\n  margin-desktop: 48px\n  margin-mobile: 20px\n---\n\n## Brand & Style\n\nThe design system is centered on a \"Therapeutic Calm\" philosophy, specifically engineered for wellness and mindfulness applications. The aesthetic prioritizes eye comfort and cognitive ease, utilizing a deep, non-pure black charcoal foundation to reduce visual fatigue during evening or low-light usage.\n\nThe style is a blend of **Minimalism** and **Modern Corporate**, focusing on generous whitespace (or \"dark space\") and a limited, purposeful color palette. Every element is designed to feel grounded and intentional, evoking a sense of stability, professional care, and premium quality. The primary interaction model is smooth and rhythmic, avoiding jarring transitions to maintain a meditative user flow.\n\n## Colors\n\nThis design system utilizes a sophisticated dark-mode palette that avoids high-frequency contrast in favor of \"Soft-High Contrast.\"\n\n- **Primary (#4db89e):** A vibrant teal used exclusively for primary actions, progress indicators, and key brand moments. It is the \"guiding light\" of the interface.\n- **Secondary (#2c3b38):** A muted, deep sage-charcoal used for surface elevations and container backgrounds to differentiate from the base canvas.\n- **Tertiary (#84d2c1):** A desaturated mint used for subtle accents, inactive states, or decorative elements.\n- **Neutral (#1a2220):** The base canvas color. It is a warm, deep charcoal that provides a restful backdrop for the teal accents.\n\nText colors should transition from a soft off-white (#e0e6e4) for high-emphasis body text to a mid-tone gray-green (#8a9995) for secondary information.\n\n## Typography\n\nThe design system exclusively uses **Noto Sans** to maintain an international, clean, and highly legible aesthetic. The typographic scale is optimized for readability against dark backgrounds, employing slightly increased line heights to prevent text \"clumping.\"\n\n- **Headlines:** Use Bold or Semi-Bold weights with tighter tracking to create an authoritative but approachable hierarchy.\n- **Body Text:** Always set in Regular weight. For long-form therapeutic content, `body-lg` is preferred to ensure a comfortable reading pace.\n- **Labels:** Set in Medium weight with slightly increased letter spacing for clarity in small-scale utility UI.\n\n## Layout & Spacing\n\nThis design system follows a **Fixed-Fluid Hybrid** grid model. On desktop, content is constrained to a 1280px max-width container, while on smaller screens, the layout becomes fluid with 20px side margins.\n\nThe spacing rhythm is built on an **8px linear scale**. To maintain the \"Tranquil\" atmosphere, use generous vertical padding between sections (usually 64px or 80px) to prevent the UI from feeling cluttered. Alignment should be strictly adhered to, creating a clear vertical axis that guides the eye naturally down the page.\n\n## Elevation & Depth\n\nIn this dark-mode environment, depth is communicated through **Tonal Layering** rather than traditional drop shadows.\n\n- **Level 0 (Base):** #1a2220 (The deepest layer).\n- **Level 1 (Cards/Containers):** #232d2b (A slightly lighter charcoal/teal tint).\n- **Level 2 (Modals/Overlays):** #2c3b38 (The secondary brand color).\n\nFor interactive elements, use **Ambient Teal Glows** instead of black shadows. A low-opacity, highly diffused glow using the primary color (#4db89e at 10-15% opacity) can be applied to active buttons or selected cards to give them a \"pulsing\" or \"energized\" feel without breaking the calm atmosphere.\n\n## Shapes\n\nThe shape language is organic and approachable. The system uses a **Rounded (Level 2)** standard to eliminate sharp edges, which can subconsciously trigger a \"harsh\" emotional response.\n\n- **Standard Components:** 0.5rem (8px) corner radius.\n- **Large Containers/Cards:** 1rem (16px) corner radius.\n- **Feature Elements:** 1.5rem (24px) corner radius for high-level sections or banners.\n\nButtons and input fields should maintain consistent 8px rounding to feel substantial and \"soft\" to the touch.\n\n## Components\n\n- **Buttons:** Primary buttons use a solid #4db89e fill with dark text (#1a2220) for maximum contrast. Secondary buttons use a #2c3b38 fill with teal text.\n- **Input Fields:** Use a #232d2b background with a subtle 1px border in #3a4a46. On focus, the border transitions to the primary teal with a soft outer glow.\n- **Cards:** Cards should not have visible borders. Use the tonal elevation (Level 1) to separate them from the background.\n- **Chips/Badges:** Use a semi-transparent version of the primary color (15% opacity) with solid teal text for a refined, glass-like appearance.\n- **Lists:** Maintain high vertical padding (16px - 20px) between list items. Use subtle dividers in #2c3b38 or simply use whitespace to define rows.\n- **Progress Bars:** Utilize the primary teal against a #2c3b38 track. The \"glow\" effect is highly encouraged for progress indicators to symbolize growth and vitality.",
+            "font": "NOTO_SANS",
+            "headlineFont": "NOTO_SANS",
+            "headlineFontFamily": "Noto Sans",
+            "labelFont": "NOTO_SANS",
+            "labelFontFamily": "Noto Sans",
+            "namedColors": {
+              "background": "#0d1513",
+              "error": "#ffb4ab",
+              "error_container": "#93000a",
+              "inverse_on_surface": "#2a3230",
+              "inverse_primary": "#006b58",
+              "inverse_surface": "#dce4e1",
+              "on_background": "#dce4e1",
+              "on_error": "#690005",
+              "on_error_container": "#ffdad6",
+              "on_primary": "#00382d",
+              "on_primary_container": "#004538",
+              "on_primary_fixed": "#002019",
+              "on_primary_fixed_variant": "#005142",
+              "on_secondary": "#243330",
+              "on_secondary_container": "#abbcb8",
+              "on_secondary_fixed": "#0f1e1c",
+              "on_secondary_fixed_variant": "#3b4a47",
+              "on_surface": "#dce4e1",
+              "on_surface_variant": "#bdc9c4",
+              "on_tertiary": "#00382f",
+              "on_tertiary_container": "#00443a",
+              "on_tertiary_fixed": "#00201b",
+              "on_tertiary_fixed_variant": "#005045",
+              "outline": "#87938e",
+              "outline_variant": "#3d4945",
+              "primary": "#70d9bd",
+              "primary_container": "#4db89e",
+              "primary_fixed": "#8df6d9",
+              "primary_fixed_dim": "#70d9bd",
+              "secondary": "#b9cac6",
+              "secondary_container": "#3d4c49",
+              "secondary_fixed": "#d5e6e1",
+              "secondary_fixed_dim": "#b9cac6",
+              "surface": "#0d1513",
+              "surface_bright": "#333b39",
+              "surface_container": "#19211f",
+              "surface_container_high": "#242c29",
+              "surface_container_highest": "#2e3634",
+              "surface_container_low": "#151d1b",
+              "surface_container_lowest": "#08100e",
+              "surface_dim": "#0d1513",
+              "surface_tint": "#70d9bd",
+              "surface_variant": "#2e3634",
+              "tertiary": "#87d5c4",
+              "tertiary_container": "#66b4a4",
+              "tertiary_fixed": "#a3f1e0",
+              "tertiary_fixed_dim": "#87d5c4"
+            },
+            "overrideNeutralColor": "#1a2220",
+            "overridePrimaryColor": "#4db89e",
+            "overrideSecondaryColor": "#2c3b38",
+            "overrideTertiaryColor": "#84d2c1",
+            "roundness": "ROUND_EIGHT",
+            "spacing": {
+              "base": "8px",
+              "container-max": "1280px",
+              "gutter-desktop": "24px",
+              "gutter-mobile": "16px",
+              "margin-desktop": "48px",
+              "margin-mobile": "20px"
+            },
+            "spacingScale": 2,
+            "typography": {
+              "body-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "28px"
+              },
+              "body-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "display-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "48px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.02em",
+                "lineHeight": "56px"
+              },
+              "display-lg-mobile": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "36px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.02em",
+                "lineHeight": "44px"
+              },
+              "headline-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px"
+              },
+              "headline-md-mobile": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "28px",
+                "fontWeight": "600",
+                "lineHeight": "36px"
+              },
+              "label-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "letterSpacing": "0.01em",
+                "lineHeight": "20px"
+              },
+              "label-sm": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "letterSpacing": "0.04em",
+                "lineHeight": "16px"
+              },
+              "title-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "lineHeight": "28px"
+              }
+            }
+          },
+          "title": "湲덉＜ ???붾㈃ - ?ㅽ겕 紐⑤뱶",
+          "width": "780",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 1,
+        "variantIndex": 1,
+        "sourceScreenId": "dce4dae5ab614c3fa80badd8ea9204a6"
+      }
+    ],
+    "notes": [
+      "Returned screen IDs are authoritative even if project or screen listings lag behind."
+    ],
+    "followUp": {
+      "screenIds": [
+        "e9d4d51d075c4698b84d854fcec5a0d6"
+      ],
+      "getCommand": "stitch screen get --project-id 3628080733028082068 --screen-id e9d4d51d075c4698b84d854fcec5a0d6 --include-html --include-image --json"
+    }
+  }
+}

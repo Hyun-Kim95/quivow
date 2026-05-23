@@ -1,0 +1,35 @@
+{
+  "projectId": "3628080733028082068",
+  "projectTitle": "Quivow 42-day abstinence",
+  "designSystem": "Tranquil Path",
+  "f2ToxinDrain": {
+    "concept": "독소 충만 → 발밑 배출 → 맑은 실루엣",
+    "heroes": [
+      { "day": 0, "screenId": "ce51482913654e0d9f585d595e0bf8bb" },
+      { "day": 12, "screenId": "ce072a8db1be4cc9b6edfc84f42db676" },
+      { "day": 42, "screenId": "10f7d2a0884c42f5ae26948e70de4e61" }
+    ],
+    "homes": [
+      { "prd": "S2", "state": "active", "day": 0, "screenId": "1f5e5db64de044e880b27d65c1cacab0" },
+      { "prd": "S2", "state": "active", "day": 12, "screenId": "dce4dae5ab614c3fa80badd8ea9204a6", "recommended": true },
+      { "prd": "S2", "state": "active", "day": 42, "screenId": "9ed6cfdc2e9e4f59bfb3f5746e1f447a" },
+      { "prd": "S2", "state": "failed", "screenId": "022cce9c2eec42fd8d0f1dc723021c40" },
+      { "prd": "S2", "state": "none", "screenId": "d73fad4e98784355a1f4c67b2a51df78" },
+      { "prd": "S2", "state": "active", "theme": "dark", "screenId": "e9d4d51d075c4698b84d854fcec5a0d6", "variantOf": "dce4dae5ab614c3fa80badd8ea9204a6" }
+    ]
+  },
+  "screens": [
+    { "prd": "S0", "screenId": "934e613477dc463787c06608625630f6", "title": "스플래시·로딩" },
+    { "prd": "S1", "screenId": "9f90ebc5fcf94c2e9df0e9c9a8ec0b89", "title": "온보딩" },
+    { "prd": "S3", "screenId": "9e39063fd3b541f4b619b5d834180bf9", "title": "마일스톤·이정표" },
+    { "prd": "S5", "screenId": "f32f2809a4e24760b1219972bd7a1c78", "title": "실패 기록" },
+    { "prd": "S6", "screenId": "8f206f7d72244d9b9bebfb3ca4ce8bc5", "title": "재시작 코칭" },
+    { "prd": "S7", "screenId": "64e12ae3968347808c5dda238a707acf", "title": "완료 축하", "note": "S2 D+42 홈(9ed6cfdc…)과 병행 참고" },
+    { "prd": "S8", "screenId": "274b089dbc31482bb7a7442f1921373f", "title": "히스토리·기록" },
+    { "prd": "S9", "screenId": "c6f3d591911b42418afc20729dd50fe1", "title": "설정" }
+  ],
+  "deprecated": {
+    "S2_abstract": "4a4866842b454bbc974c63690eeb0fc7",
+    "hero_abstract": "d5c064f896ba4574a4056f3bb8955495"
+  }
+}

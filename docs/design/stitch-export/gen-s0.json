@@ -1,0 +1,404 @@
+﻿{
+  "ok": true,
+  "data": {
+    "kind": "generate",
+    "projectId": "3628080733028082068",
+    "count": 2,
+    "messages": [
+      "I've created the Quivow splash screen (S0), setting a tranquil tone for the 42-day abstinence journey.\n\n### Design Highlights:\n- **Brand Identity**: Introduced the new **Quivow wordmark logo** in a calm teal, paired with the supportive subtitle \"42??湲덉＜ ?숉뻾\" (42-Day Sobriety Companion).\n- **Tranquil Aesthetic**: Used a warm off-white background and minimalist layout to create a therapeutic and stress-free first impression.\n- **Loading State**: Integrated a subtle, non-intrusive loading indicator to maintain the wellness-focused atmosphere.\n- **Consistency**: Established a dedicated design system and predicted shared components to ensure all subsequent screens follow the same visual language and Korean localization.\n\nHow would you like to proceed? We could build out the onboarding flow or move straight to the main challenge dashboard."
+    ],
+    "items": [
+      {
+        "id": "7c0414c42a15460092d5b9555bde2241",
+        "screenId": "7c0414c42a15460092d5b9555bde2241",
+        "projectId": "3628080733028082068",
+        "title": "Quivow Logo Wordmark",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0uh8DwdVnEL9b_tdLkge846dzQqHqeqXUtmSlWVHXGASyQ9N6tJ2Vv5kS7MWmz9Gkcz_C3ANEUVxml7kJtDm5vO_km9RJEqEcO7cevrlPBBjjqgNnd5UHBiJxRSOftruK3lGHr0wi_VLh3hKKJyJTF8tMg7mhOdR6A258b2_jztMmnu7Yu_Ud8yxnUgri_kydaQmgx_LiAEli9hTW2uYx_NKAKU8WzESJr4DpQE65alhCztfUpe-_5ZwuA",
+        "data": {
+          "generatedBy": "interactive_ui_controller",
+          "height": "60",
+          "htmlCode": {
+            "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2YyYTU3Y2JkNmI5YzQzMWNhZTU2YWRiYWIxNTY3ODI1EgsSBxDDmojUnh8YAZIBIwoKcHJvamVjdF9pZBIVQhMzNjI4MDgwNzMzMDI4MDgyMDY4&filename=&opi=96797242",
+            "mimeType": "image/svg+xml",
+            "name": "projects/3628080733028082068/files/1ceed84cdb1441baa6e0f3301ad5f07f"
+          },
+          "id": "7c0414c42a15460092d5b9555bde2241",
+          "name": "projects/3628080733028082068/screens/7c0414c42a15460092d5b9555bde2241",
+          "prompt": "Brand logo. - Primary color: #2d7d8e\n- Font: notoSans\n- Mode: light\n- Roundness: rounded-md\n",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "displayMode": "SVG",
+            "status": "COMPLETE"
+          },
+          "screenType": "IMAGE",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uh8DwdVnEL9b_tdLkge846dzQqHqeqXUtmSlWVHXGASyQ9N6tJ2Vv5kS7MWmz9Gkcz_C3ANEUVxml7kJtDm5vO_km9RJEqEcO7cevrlPBBjjqgNnd5UHBiJxRSOftruK3lGHr0wi_VLh3hKKJyJTF8tMg7mhOdR6A258b2_jztMmnu7Yu_Ud8yxnUgri_kydaQmgx_LiAEli9hTW2uYx_NKAKU8WzESJr4DpQE65alhCztfUpe-_5ZwuA",
+            "name": "projects/3628080733028082068/files/c05f18366c654f12b1f77a2a3207f60d"
+          },
+          "theme": {},
+          "title": "Quivow Logo Wordmark",
+          "width": "200",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 1
+      },
+      {
+        "id": "934e613477dc463787c06608625630f6",
+        "screenId": "934e613477dc463787c06608625630f6",
+        "projectId": "3628080733028082068",
+        "title": "Splash Screen (S0) - Loading",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujdyJDnxtlzRMG0CrnVbaWvptYubyXw3J7IZgmo0Mo2MmbjCmCPFNRauj9zww-RZiNtOWOuG4mTAGSGYSBeBBjqJIriZ7YywkcchMz9NxWEewleNXLQiGtFp9b3_10YZD_15TUgiAYLLQVgvDrimp73ZkVDXclRK5EhsO-VGAwi7HBBJS1dE4q_jYUwdAt1tuW1m4lk7dF4DtaDOZs74vtSjTRKLmgpR0uTWFln-vg6vriM9yTz5jAKMrk",
+        "data": {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Tranquil Path",
+              "styleGuidelines": "## Brand & Style\n\nThe design system is centered on the \"Tranquil Path\" philosophy, specifically tailored for the 42-day abstinence journey of the Quivow application. The brand personality is therapeutic, non-judgmental, and profoundly calm. It aims to evoke a sense of steady progress and psychological safety, reducing the anxiety often associated with habit breaking.\n\nThe visual style is a blend of **Minimalism** and **Soft Modernism**. It prioritizes high-quality negative space and a restrained color palette to prevent cognitive overload. Every element is designed to feel intentional and supportive, guiding the user through their daily reflections without friction. The aesthetic avoids aggressive \"productivity\" tropes, opting instead for a wellness-focused environment that feels like a digital sanctuary.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **centered fixed-grid model** for desktop and tablet to maintain focus and minimize distraction, while adopting a fluid model for mobile. Since the app is a personal companion, the \"single column\" feel is preferred to keep the user?셲 eye on one task at a time.\n\n- **The 8px Rhythm:** All spacing and sizing must be multiples of 8px to ensure a consistent visual cadence.\n- **Breathing Room:** Use `xl` (32px) or `xxl` (48px) spacing between major sections to emphasize the minimalist aesthetic.\n- **Container:** The primary content container is capped at 600px on wider screens to keep line lengths optimal for reading reflections.\n- **Mobile:** Margins are set to 20px to provide a comfortable frame for the thumb-driven interface.\n\n## Elevation & Depth\n\nTo maintain a therapeutic atmosphere, the design system avoids heavy shadows or jarring depth changes. \n\n- **Tonal Layering:** Depth is primarily communicated through subtle shifts in background color. Interactive surfaces may use a slightly lighter version of the background or a very thin 1px border in a muted neutral.\n- **Ambient Softness:** When shadows are necessary (e.g., for floating action buttons or primary cards), they must be extra-diffused. Use a large blur radius (16px+) with a very low opacity (5-8%) and a slight tint of the primary Calm Teal to integrate the shadow into the environment.\n- **Flat Elevation:** Most components should appear to rest directly on the surface, using \"ghost borders\" (low-contrast outlines) rather than shadows to define their boundaries.\n\n## Components\n\n### Buttons\n- **Primary:** Filled with Calm Teal, white text. No shadow, 8px rounded corners.\n- **Secondary/Supportive:** Outlined with Gentle Failure Terracotta, terracotta text. Used for \"I slipped\" or \"Need help\" actions to feel less like a command and more like an invitation.\n- **Ghost:** No background, teal text. Used for minor actions like \"Skip\" or \"Back.\"\n\n### Cards\nCards are the primary container for daily logs and progress. They should use a subtle 1px border (#e5e0da) and no shadow. The background should be pure white (#ffffff) to pop slightly against the Warm Off-white page background.\n\n### Input Fields\nInputs are minimalist: a bottom-border only or a very soft 1px surrounding border. Focus states should transition the border color to Calm Teal with a subtle 2px outer glow of the same color at 10% opacity.\n\n### Progress Indicators\nThe 42-day count should be represented by organic, circular forms rather than rigid bar graphs. Use a \"path\" metaphor?봞 winding line or a sequence of soft circles?봳o visualize the journey.\n\n### Chips & Tags\nUsed for mood tracking (e.g., \"Anxious,\" \"Calm,\" \"Hopeful\"). These should have 16px padding on the horizontal axis and use soft, muted background tints derived from the primary/secondary colors.",
+              "theme": {
+                "bodyFont": "NOTO_SANS",
+                "bodyFontFamily": "Noto Sans",
+                "colorMode": "LIGHT",
+                "colorVariant": "FIDELITY",
+                "customColor": "#2d7d8e",
+                "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fff8f3'\n  surface-dim: '#dfd9d3'\n  surface-bright: '#fff8f3'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#faf2ed'\n  surface-container: '#f4ede7'\n  surface-container-high: '#eee7e1'\n  surface-container-highest: '#e8e1dc'\n  on-surface: '#1e1b18'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#33302c'\n  inverse-on-surface: '#f7efea'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#8d4d3e'\n  on-secondary: '#ffffff'\n  secondary-container: '#ffac99'\n  on-secondary-container: '#7a3e30'\n  tertiary: '#426156'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#5a7a6e'\n  on-tertiary-container: '#ecfff6'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#ffdad2'\n  secondary-fixed-dim: '#ffb4a3'\n  on-secondary-fixed: '#390c04'\n  on-secondary-fixed-variant: '#703628'\n  tertiary-fixed: '#c8eadc'\n  tertiary-fixed-dim: '#accec0'\n  on-tertiary-fixed: '#012018'\n  on-tertiary-fixed-variant: '#2e4d42'\n  background: '#fff8f3'\n  on-background: '#1e1b18'\n  surface-variant: '#e8e1dc'\ntypography:\n  display:\n    fontFamily: Noto Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  headline-sm:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-lg:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.04em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 11px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  xxl: 48px\n  container-max: 600px\n  gutter: 16px\n  margin-mobile: 20px\n---\n\n## Brand & Style\n\nThe design system is centered on the \"Tranquil Path\" philosophy, specifically tailored for the 42-day abstinence journey of the Quivow application. The brand personality is therapeutic, non-judgmental, and profoundly calm. It aims to evoke a sense of steady progress and psychological safety, reducing the anxiety often associated with habit breaking.\n\nThe visual style is a blend of **Minimalism** and **Soft Modernism**. It prioritizes high-quality negative space and a restrained color palette to prevent cognitive overload. Every element is designed to feel intentional and supportive, guiding the user through their daily reflections without friction. The aesthetic avoids aggressive \"productivity\" tropes, opting instead for a wellness-focused environment that feels like a digital sanctuary.\n\n## Colors\n\nThe color strategy for the design system is rooted in color therapy. The palette is anchored by **Calm Teal**, a color that signifies stability and mental clarity, used for primary actions and progress indicators. **Gentle Failure Terracotta** is utilized specifically for moments of setback or vulnerability; it is a warm, earthy tone designed to feel like a supportive embrace rather than a red-alert warning.\n\nThe background uses **Warm Off-white** (#fbf9f6) to reduce eye strain and provide a soft, paper-like texture to the interface. Neutral tones are derived from warm slates rather than pure blacks to maintain the organic, approachable feel. Surfaces should primarily use tonal shifts of the background color or very subtle opacity changes to maintain a light, airy atmosphere.\n\n## Typography\n\nThis design system utilizes **Noto Sans** exclusively to ensure universal legibility and a neutral, friendly tone. The typographic hierarchy is designed to be spacious. \n\n- **Display and Headlines:** Use tighter letter spacing and heavier weights to create clear landmarks in the user journey.\n- **Body Text:** Optimized for long-form reflection and reading, utilizing a generous line height (1.5x) to prevent visual crowding.\n- **Labels:** Used for metadata and small UI hints, employing slightly increased letter spacing to maintain readability at small scales.\n\nOn mobile devices, headline sizes should scale down to ensure that inspirational quotes and daily check-ins remain the focal point without overwhelming the screen.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **centered fixed-grid model** for desktop and tablet to maintain focus and minimize distraction, while adopting a fluid model for mobile. Since the app is a personal companion, the \"single column\" feel is preferred to keep the user?셲 eye on one task at a time.\n\n- **The 8px Rhythm:** All spacing and sizing must be multiples of 8px to ensure a consistent visual cadence.\n- **Breathing Room:** Use `xl` (32px) or `xxl` (48px) spacing between major sections to emphasize the minimalist aesthetic.\n- **Container:** The primary content container is capped at 600px on wider screens to keep line lengths optimal for reading reflections.\n- **Mobile:** Margins are set to 20px to provide a comfortable frame for the thumb-driven interface.\n\n## Elevation & Depth\n\nTo maintain a therapeutic atmosphere, the design system avoids heavy shadows or jarring depth changes. \n\n- **Tonal Layering:** Depth is primarily communicated through subtle shifts in background color. Interactive surfaces may use a slightly lighter version of the background or a very thin 1px border in a muted neutral.\n- **Ambient Softness:** When shadows are necessary (e.g., for floating action buttons or primary cards), they must be extra-diffused. Use a large blur radius (16px+) with a very low opacity (5-8%) and a slight tint of the primary Calm Teal to integrate the shadow into the environment.\n- **Flat Elevation:** Most components should appear to rest directly on the surface, using \"ghost borders\" (low-contrast outlines) rather than shadows to define their boundaries.\n\n## Shapes\n\nThe shape language is defined by **Soft Roundedness (8px)**. This specific radius strikes a balance between professional modernism and approachable wellness. \n\n- **Standard Elements:** Buttons, input fields, and small cards use the base 0.5rem (8px) radius.\n- **Large Containers:** Daily reflection cards and progress modules use `rounded-lg` (16px) to feel more like distinct, tactile objects.\n- **Interactive Pill:** Elements like tags or filter chips may use a full pill shape to distinguish them from actionable buttons.\n\nAvoid sharp corners entirely, as they conflict with the \"Tranquil Path\" narrative.\n\n## Components\n\n### Buttons\n- **Primary:** Filled with Calm Teal, white text. No shadow, 8px rounded corners.\n- **Secondary/Supportive:** Outlined with Gentle Failure Terracotta, terracotta text. Used for \"I slipped\" or \"Need help\" actions to feel less like a command and more like an invitation.\n- **Ghost:** No background, teal text. Used for minor actions like \"Skip\" or \"Back.\"\n\n### Cards\nCards are the primary container for daily logs and progress. They should use a subtle 1px border (#e5e0da) and no shadow. The background should be pure white (#ffffff) to pop slightly against the Warm Off-white page background.\n\n### Input Fields\nInputs are minimalist: a bottom-border only or a very soft 1px surrounding border. Focus states should transition the border color to Calm Teal with a subtle 2px outer glow of the same color at 10% opacity.\n\n### Progress Indicators\nThe 42-day count should be represented by organic, circular forms rather than rigid bar graphs. Use a \"path\" metaphor?봞 winding line or a sequence of soft circles?봳o visualize the journey.\n\n### Chips & Tags\nUsed for mood tracking (e.g., \"Anxious,\" \"Calm,\" \"Hopeful\"). These should have 16px padding on the horizontal axis and use soft, muted background tints derived from the primary/secondary colors.",
+                "font": "NOTO_SANS",
+                "headlineFont": "NOTO_SANS",
+                "headlineFontFamily": "Noto Sans",
+                "labelFont": "NOTO_SANS",
+                "labelFontFamily": "Noto Sans",
+                "namedColors": {
+                  "background": "#fff8f3",
+                  "error": "#ba1a1a",
+                  "error_container": "#ffdad6",
+                  "inverse_on_surface": "#f7efea",
+                  "inverse_primary": "#87d2e4",
+                  "inverse_surface": "#33302c",
+                  "on_background": "#1e1b18",
+                  "on_error": "#ffffff",
+                  "on_error_container": "#93000a",
+                  "on_primary": "#ffffff",
+                  "on_primary_container": "#f3fcff",
+                  "on_primary_fixed": "#001f26",
+                  "on_primary_fixed_variant": "#004e5b",
+                  "on_secondary": "#ffffff",
+                  "on_secondary_container": "#7a3e30",
+                  "on_secondary_fixed": "#390c04",
+                  "on_secondary_fixed_variant": "#703628",
+                  "on_surface": "#1e1b18",
+                  "on_surface_variant": "#3f484b",
+                  "on_tertiary": "#ffffff",
+                  "on_tertiary_container": "#ecfff6",
+                  "on_tertiary_fixed": "#012018",
+                  "on_tertiary_fixed_variant": "#2e4d42",
+                  "outline": "#6f797c",
+                  "outline_variant": "#bec8cb",
+                  "primary": "#006474",
+                  "primary_container": "#2d7d8e",
+                  "primary_fixed": "#a9edff",
+                  "primary_fixed_dim": "#87d2e4",
+                  "secondary": "#8d4d3e",
+                  "secondary_container": "#ffac99",
+                  "secondary_fixed": "#ffdad2",
+                  "secondary_fixed_dim": "#ffb4a3",
+                  "surface": "#fff8f3",
+                  "surface_bright": "#fff8f3",
+                  "surface_container": "#f4ede7",
+                  "surface_container_high": "#eee7e1",
+                  "surface_container_highest": "#e8e1dc",
+                  "surface_container_low": "#faf2ed",
+                  "surface_container_lowest": "#ffffff",
+                  "surface_dim": "#dfd9d3",
+                  "surface_tint": "#086878",
+                  "surface_variant": "#e8e1dc",
+                  "tertiary": "#426156",
+                  "tertiary_container": "#5a7a6e",
+                  "tertiary_fixed": "#c8eadc",
+                  "tertiary_fixed_dim": "#accec0"
+                },
+                "overrideNeutralColor": "#5c5854",
+                "overridePrimaryColor": "#2d7d8e",
+                "overrideSecondaryColor": "#d98c7a",
+                "overrideTertiaryColor": "#6e8e82",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "base": "8px",
+                  "container-max": "600px",
+                  "gutter": "16px",
+                  "lg": "24px",
+                  "margin-mobile": "20px",
+                  "md": "16px",
+                  "sm": "8px",
+                  "xl": "32px",
+                  "xs": "4px",
+                  "xxl": "48px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "body-sm": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "400",
+                    "lineHeight": "20px"
+                  },
+                  "display": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "48px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "56px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "32px",
+                    "fontWeight": "600",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "40px"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "28px",
+                    "fontWeight": "600",
+                    "lineHeight": "36px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "32px"
+                  },
+                  "headline-sm": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "20px",
+                    "fontWeight": "600",
+                    "lineHeight": "28px"
+                  },
+                  "label-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "600",
+                    "letterSpacing": "0.01em",
+                    "lineHeight": "20px"
+                  },
+                  "label-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.04em",
+                    "lineHeight": "16px"
+                  },
+                  "label-sm": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "11px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.05em",
+                    "lineHeight": "16px"
+                  }
+                }
+              }
+            },
+            "name": "assets/65a21c841aa34cacaf2572186f7bc713",
+            "version": "1"
+          },
+          "deviceType": "MOBILE",
+          "generatedBy": "figaro_agent",
+          "height": "1768",
+          "htmlCode": {
+            "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzgxMjAyNmI5OWNjMjQ4M2RiYjZkYjExN2M5MjhjZDY1EgsSBxDDmojUnh8YAZIBIwoKcHJvamVjdF9pZBIVQhMzNjI4MDgwNzMzMDI4MDgyMDY4&filename=&opi=96797242",
+            "mimeType": "text/html",
+            "name": "projects/3628080733028082068/files/e151fb3dd0804b0d88c2b6de83298135"
+          },
+          "id": "934e613477dc463787c06608625630f6",
+          "name": "projects/3628080733028082068/screens/934e613477dc463787c06608625630f6",
+          "prompt": "Splash screen (S0) for Quivow mobile app.\nLayout: Centered.\nContent:\n- Centered Quivow logo wordmark ({{DATA:IMAGE:IMAGE_28}}).\n- Subtitle below the logo: \"42??湲덉＜ ?숉뻾\" (Noto Sans, calm teal).\n- Subtle, minimalist loading indicator (e.g., a simple fading circle or soft pulse) below the subtitle.\n- Background: Minimal warm off-white ({{DATA:DESIGN_SYSTEM:DESIGN_SYSTEM_29}} surface).\n- No buttons, no navigation, no headers. Full focus on brand and loading state.\nTone: Tranquil, wellness-focused.\n## Available Images\nYou MUST include the following images in this design. You must reference them\nby putting their exact placeholder IDs in `src` attributes or CSS\n`background-image` rules. Do NOT use external URLs or generate new\nplaceholders. Preserve these IDs exactly as written. Read each image's\nDescription to understand its subject, intended section, and visual role.\n\n- {{DATA:IMAGE:IMAGE_28}}\n  Alt Text: Quivow Logo Wordmark\n  Description: Brand logo. - Primary color: #2d7d8e\n- Font: notoSans\n- Mode: light\n- Roundness: rounded-md\n\n  Dimensions: 200x60\n  Aspect Ratio: 3.33\n  Colors: #2d7d8e\n",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "DESIGN",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujdyJDnxtlzRMG0CrnVbaWvptYubyXw3J7IZgmo0Mo2MmbjCmCPFNRauj9zww-RZiNtOWOuG4mTAGSGYSBeBBjqJIriZ7YywkcchMz9NxWEewleNXLQiGtFp9b3_10YZD_15TUgiAYLLQVgvDrimp73ZkVDXclRK5EhsO-VGAwi7HBBJS1dE4q_jYUwdAt1tuW1m4lk7dF4DtaDOZs74vtSjTRKLmgpR0uTWFln-vg6vriM9yTz5jAKMrk",
+            "name": "projects/3628080733028082068/files/c687c2c644044a04969504781c56fcb1"
+          },
+          "theme": {
+            "bodyFont": "NOTO_SANS",
+            "bodyFontFamily": "Noto Sans",
+            "colorMode": "LIGHT",
+            "colorVariant": "FIDELITY",
+            "customColor": "#2d7d8e",
+            "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fff8f3'\n  surface-dim: '#dfd9d3'\n  surface-bright: '#fff8f3'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#faf2ed'\n  surface-container: '#f4ede7'\n  surface-container-high: '#eee7e1'\n  surface-container-highest: '#e8e1dc'\n  on-surface: '#1e1b18'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#33302c'\n  inverse-on-surface: '#f7efea'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#8d4d3e'\n  on-secondary: '#ffffff'\n  secondary-container: '#ffac99'\n  on-secondary-container: '#7a3e30'\n  tertiary: '#426156'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#5a7a6e'\n  on-tertiary-container: '#ecfff6'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#ffdad2'\n  secondary-fixed-dim: '#ffb4a3'\n  on-secondary-fixed: '#390c04'\n  on-secondary-fixed-variant: '#703628'\n  tertiary-fixed: '#c8eadc'\n  tertiary-fixed-dim: '#accec0'\n  on-tertiary-fixed: '#012018'\n  on-tertiary-fixed-variant: '#2e4d42'\n  background: '#fff8f3'\n  on-background: '#1e1b18'\n  surface-variant: '#e8e1dc'\ntypography:\n  display:\n    fontFamily: Noto Sans\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n    letterSpacing: -0.01em\n  headline-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 28px\n    fontWeight: '600'\n    lineHeight: 36px\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  headline-sm:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-sm:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-lg:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '600'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.04em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 11px\n    fontWeight: '500'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 8px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  xxl: 48px\n  container-max: 600px\n  gutter: 16px\n  margin-mobile: 20px\n---\n\n## Brand & Style\n\nThe design system is centered on the \"Tranquil Path\" philosophy, specifically tailored for the 42-day abstinence journey of the Quivow application. The brand personality is therapeutic, non-judgmental, and profoundly calm. It aims to evoke a sense of steady progress and psychological safety, reducing the anxiety often associated with habit breaking.\n\nThe visual style is a blend of **Minimalism** and **Soft Modernism**. It prioritizes high-quality negative space and a restrained color palette to prevent cognitive overload. Every element is designed to feel intentional and supportive, guiding the user through their daily reflections without friction. The aesthetic avoids aggressive \"productivity\" tropes, opting instead for a wellness-focused environment that feels like a digital sanctuary.\n\n## Colors\n\nThe color strategy for the design system is rooted in color therapy. The palette is anchored by **Calm Teal**, a color that signifies stability and mental clarity, used for primary actions and progress indicators. **Gentle Failure Terracotta** is utilized specifically for moments of setback or vulnerability; it is a warm, earthy tone designed to feel like a supportive embrace rather than a red-alert warning.\n\nThe background uses **Warm Off-white** (#fbf9f6) to reduce eye strain and provide a soft, paper-like texture to the interface. Neutral tones are derived from warm slates rather than pure blacks to maintain the organic, approachable feel. Surfaces should primarily use tonal shifts of the background color or very subtle opacity changes to maintain a light, airy atmosphere.\n\n## Typography\n\nThis design system utilizes **Noto Sans** exclusively to ensure universal legibility and a neutral, friendly tone. The typographic hierarchy is designed to be spacious. \n\n- **Display and Headlines:** Use tighter letter spacing and heavier weights to create clear landmarks in the user journey.\n- **Body Text:** Optimized for long-form reflection and reading, utilizing a generous line height (1.5x) to prevent visual crowding.\n- **Labels:** Used for metadata and small UI hints, employing slightly increased letter spacing to maintain readability at small scales.\n\nOn mobile devices, headline sizes should scale down to ensure that inspirational quotes and daily check-ins remain the focal point without overwhelming the screen.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **centered fixed-grid model** for desktop and tablet to maintain focus and minimize distraction, while adopting a fluid model for mobile. Since the app is a personal companion, the \"single column\" feel is preferred to keep the user?셲 eye on one task at a time.\n\n- **The 8px Rhythm:** All spacing and sizing must be multiples of 8px to ensure a consistent visual cadence.\n- **Breathing Room:** Use `xl` (32px) or `xxl` (48px) spacing between major sections to emphasize the minimalist aesthetic.\n- **Container:** The primary content container is capped at 600px on wider screens to keep line lengths optimal for reading reflections.\n- **Mobile:** Margins are set to 20px to provide a comfortable frame for the thumb-driven interface.\n\n## Elevation & Depth\n\nTo maintain a therapeutic atmosphere, the design system avoids heavy shadows or jarring depth changes. \n\n- **Tonal Layering:** Depth is primarily communicated through subtle shifts in background color. Interactive surfaces may use a slightly lighter version of the background or a very thin 1px border in a muted neutral.\n- **Ambient Softness:** When shadows are necessary (e.g., for floating action buttons or primary cards), they must be extra-diffused. Use a large blur radius (16px+) with a very low opacity (5-8%) and a slight tint of the primary Calm Teal to integrate the shadow into the environment.\n- **Flat Elevation:** Most components should appear to rest directly on the surface, using \"ghost borders\" (low-contrast outlines) rather than shadows to define their boundaries.\n\n## Shapes\n\nThe shape language is defined by **Soft Roundedness (8px)**. This specific radius strikes a balance between professional modernism and approachable wellness. \n\n- **Standard Elements:** Buttons, input fields, and small cards use the base 0.5rem (8px) radius.\n- **Large Containers:** Daily reflection cards and progress modules use `rounded-lg` (16px) to feel more like distinct, tactile objects.\n- **Interactive Pill:** Elements like tags or filter chips may use a full pill shape to distinguish them from actionable buttons.\n\nAvoid sharp corners entirely, as they conflict with the \"Tranquil Path\" narrative.\n\n## Components\n\n### Buttons\n- **Primary:** Filled with Calm Teal, white text. No shadow, 8px rounded corners.\n- **Secondary/Supportive:** Outlined with Gentle Failure Terracotta, terracotta text. Used for \"I slipped\" or \"Need help\" actions to feel less like a command and more like an invitation.\n- **Ghost:** No background, teal text. Used for minor actions like \"Skip\" or \"Back.\"\n\n### Cards\nCards are the primary container for daily logs and progress. They should use a subtle 1px border (#e5e0da) and no shadow. The background should be pure white (#ffffff) to pop slightly against the Warm Off-white page background.\n\n### Input Fields\nInputs are minimalist: a bottom-border only or a very soft 1px surrounding border. Focus states should transition the border color to Calm Teal with a subtle 2px outer glow of the same color at 10% opacity.\n\n### Progress Indicators\nThe 42-day count should be represented by organic, circular forms rather than rigid bar graphs. Use a \"path\" metaphor?봞 winding line or a sequence of soft circles?봳o visualize the journey.\n\n### Chips & Tags\nUsed for mood tracking (e.g., \"Anxious,\" \"Calm,\" \"Hopeful\"). These should have 16px padding on the horizontal axis and use soft, muted background tints derived from the primary/secondary colors.",
+            "font": "NOTO_SANS",
+            "headlineFont": "NOTO_SANS",
+            "headlineFontFamily": "Noto Sans",
+            "labelFont": "NOTO_SANS",
+            "labelFontFamily": "Noto Sans",
+            "namedColors": {
+              "background": "#fff8f3",
+              "error": "#ba1a1a",
+              "error_container": "#ffdad6",
+              "inverse_on_surface": "#f7efea",
+              "inverse_primary": "#87d2e4",
+              "inverse_surface": "#33302c",
+              "on_background": "#1e1b18",
+              "on_error": "#ffffff",
+              "on_error_container": "#93000a",
+              "on_primary": "#ffffff",
+              "on_primary_container": "#f3fcff",
+              "on_primary_fixed": "#001f26",
+              "on_primary_fixed_variant": "#004e5b",
+              "on_secondary": "#ffffff",
+              "on_secondary_container": "#7a3e30",
+              "on_secondary_fixed": "#390c04",
+              "on_secondary_fixed_variant": "#703628",
+              "on_surface": "#1e1b18",
+              "on_surface_variant": "#3f484b",
+              "on_tertiary": "#ffffff",
+              "on_tertiary_container": "#ecfff6",
+              "on_tertiary_fixed": "#012018",
+              "on_tertiary_fixed_variant": "#2e4d42",
+              "outline": "#6f797c",
+              "outline_variant": "#bec8cb",
+              "primary": "#006474",
+              "primary_container": "#2d7d8e",
+              "primary_fixed": "#a9edff",
+              "primary_fixed_dim": "#87d2e4",
+              "secondary": "#8d4d3e",
+              "secondary_container": "#ffac99",
+              "secondary_fixed": "#ffdad2",
+              "secondary_fixed_dim": "#ffb4a3",
+              "surface": "#fff8f3",
+              "surface_bright": "#fff8f3",
+              "surface_container": "#f4ede7",
+              "surface_container_high": "#eee7e1",
+              "surface_container_highest": "#e8e1dc",
+              "surface_container_low": "#faf2ed",
+              "surface_container_lowest": "#ffffff",
+              "surface_dim": "#dfd9d3",
+              "surface_tint": "#086878",
+              "surface_variant": "#e8e1dc",
+              "tertiary": "#426156",
+              "tertiary_container": "#5a7a6e",
+              "tertiary_fixed": "#c8eadc",
+              "tertiary_fixed_dim": "#accec0"
+            },
+            "overrideNeutralColor": "#5c5854",
+            "overridePrimaryColor": "#2d7d8e",
+            "overrideSecondaryColor": "#d98c7a",
+            "overrideTertiaryColor": "#6e8e82",
+            "roundness": "ROUND_EIGHT",
+            "spacing": {
+              "base": "8px",
+              "container-max": "600px",
+              "gutter": "16px",
+              "lg": "24px",
+              "margin-mobile": "20px",
+              "md": "16px",
+              "sm": "8px",
+              "xl": "32px",
+              "xs": "4px",
+              "xxl": "48px"
+            },
+            "spacingScale": 2,
+            "typography": {
+              "body-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "28px"
+              },
+              "body-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "body-sm": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "20px"
+              },
+              "display": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "48px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.02em",
+                "lineHeight": "56px"
+              },
+              "headline-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "letterSpacing": "-0.01em",
+                "lineHeight": "40px"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "28px",
+                "fontWeight": "600",
+                "lineHeight": "36px"
+              },
+              "headline-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "lineHeight": "32px"
+              },
+              "headline-sm": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "20px",
+                "fontWeight": "600",
+                "lineHeight": "28px"
+              },
+              "label-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "letterSpacing": "0.01em",
+                "lineHeight": "20px"
+              },
+              "label-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "letterSpacing": "0.04em",
+                "lineHeight": "16px"
+              },
+              "label-sm": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "11px",
+                "fontWeight": "500",
+                "letterSpacing": "0.05em",
+                "lineHeight": "16px"
+              }
+            }
+          },
+          "title": "Splash Screen (S0) - Loading",
+          "width": "780",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 2
+      }
+    ],
+    "notes": [],
+    "followUp": {
+      "screenIds": [
+        "7c0414c42a15460092d5b9555bde2241",
+        "934e613477dc463787c06608625630f6"
+      ],
+      "getCommand": "stitch screen get --project-id 3628080733028082068 --screen-id 7c0414c42a15460092d5b9555bde2241 --screen-id 934e613477dc463787c06608625630f6 --include-html --include-image --json"
+    }
+  }
+}

@@ -1,0 +1,368 @@
+﻿{
+  "ok": true,
+  "data": {
+    "kind": "generate",
+    "projectId": "3628080733028082068",
+    "count": 2,
+    "messages": [
+      "I've designed the empty state home screen for Quivow's \"Tranquil Path\" experience.\n\n### Design Highlights:\n- **Tranquil Empty State**: Replaced the complex visualization with a minimalist, calm circle illustration (A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.) to maintain a peaceful atmosphere even when no challenge is active.\n- **Clear Call to Action**: The primary \"梨뚮┛吏 ?쒖옉\" (Start Challenge) button is prominently placed in your signature teal (#2d7d8e), providing a clear and supportive next step for the user.\n- **Consistent Navigation**: Integrated the core navigation (?? ?댁젙?? 湲곕줉, ?ㅼ젙) to ensure the user feels grounded and knows how to access other areas of the app.\n- **Wellness Aesthetic**: Applied the \"Tranquil Path\" design system, using Noto Sans on a warm off-white background to ensure a compassionate, clutter-free mobile experience.\n\nWould you like to see how the onboarding flow looks when they click \"Start Challenge,\" or should we refine the visual style of the empty state?"
+    ],
+    "items": [
+      {
+        "id": "a20a672739174ead83040de3f1756135",
+        "screenId": "a20a672739174ead83040de3f1756135",
+        "projectId": "3628080733028082068",
+        "title": "A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugmbkdrFLT-RbhMGsIH5AE4i7_rqE0BZAOHeOYKipkqn6wy2ZgWsUqzY5_zssnt4UGe_HJBJEveiwJCQb0AFxQazI_b9HIGih53rSzludMbfFXcJGlAOz08N4Rw-zBY04ePwNJRedHDS7F4_A94mDBpG4KyM2cVrvS9iYmpQYWAGfcqlZG7XiN3PYHj8FhwmKRJBuPiBP0CDq1CeGIilO2GSr3VDBxPC8aE-hqzelLhUJDsfqpInMxAN8s",
+        "data": {
+          "generatedBy": "interactive_ui_controller",
+          "height": "1024",
+          "id": "a20a672739174ead83040de3f1756135",
+          "name": "projects/3628080733028082068/screens/a20a672739174ead83040de3f1756135",
+          "prompt": "A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "IMAGE",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ugmbkdrFLT-RbhMGsIH5AE4i7_rqE0BZAOHeOYKipkqn6wy2ZgWsUqzY5_zssnt4UGe_HJBJEveiwJCQb0AFxQazI_b9HIGih53rSzludMbfFXcJGlAOz08N4Rw-zBY04ePwNJRedHDS7F4_A94mDBpG4KyM2cVrvS9iYmpQYWAGfcqlZG7XiN3PYHj8FhwmKRJBuPiBP0CDq1CeGIilO2GSr3VDBxPC8aE-hqzelLhUJDsfqpInMxAN8s",
+            "name": "projects/3628080733028082068/files/28aa32ad040642ceaf51a5914c01ebca"
+          },
+          "theme": {},
+          "title": "A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.",
+          "width": "1024",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 1
+      },
+      {
+        "id": "d73fad4e98784355a1f4c67b2a51df78",
+        "screenId": "d73fad4e98784355a1f4c67b2a51df78",
+        "projectId": "3628080733028082068",
+        "title": "??- 梨뚮┛吏 ?놁쓬 (Empty State)",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujggDYb2uy8NKSpcFh-TlJWYIkSpqAmTan-rdNTzJUCMY56D79Nx6SPCAHW5Naou0bXB7JheOCcDlPz7_bg1IwWcR5G41yP3p5Y1oOBzN6QmZ-IhhcTI__oOnwqQSmQwGyijiiQDU8kQtjJBzbH1scBOIs5RVj71-5sBHesMA8XqdCFiAmCa_Rs7x0KdQG1lkjk8Y5BhAk7BpzZv3hkIz8aYInsfMhvOPsZSVXwqzveUOli3yLMlBi1vHE",
+        "data": {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Tranquil Path",
+              "styleGuidelines": "## Brand & Style\n\nThe design system is centered on the journey of recovery and renewal, specifically tailored for a 42-day abstinence program. The brand personality is compassionate, steady, and non-judgmental, aiming to evoke a sense of quiet confidence and emotional safety. \n\nThe aesthetic follows a **Minimalist** approach with a high degree of \"breathability.\" It avoids cluttered interfaces or aggressive gamification, opting instead for a serene environment that reduces cognitive load during high-stress moments. The UI utilizes ample whitespace, subtle tonal transitions, and high-quality typography to create a professional yet deeply empathetic user experience. By focusing on essential information?봲uch as current progress and daily reflection?봳he system guides the user along their path without overwhelming them.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **Fixed-Fluid Hybrid** model. On mobile, content is fluid with a 20px margin. On larger screens, the main content area is capped at 600px to maintain a focused, intimate reading experience suitable for personal wellness.\n\nThe spacing rhythm is built on a 4px baseline, but defaults to 16px (md) and 24px (lg) for most component grouping. High-level sections (like \"Daily Reflection\" vs \"Progress Stats\") should use 48px (xxl) vertical spacing to create a clear visual break without the need for heavy dividers.\n\n## Elevation & Depth\n\nTo maintain the minimalist and tranquil aesthetic, this design system avoids heavy drop shadows. Depth is communicated through **Tonal Layers** and extremely subtle, diffused shadows.\n\n- **Level 0 (Surface):** The background off-white (#fbf9f6).\n- **Level 1 (Cards):** Pure white (#ffffff) surfaces with a 1px stroke in a very light grey-teal (5% opacity of primary) to define edges.\n- **Level 2 (Interactive):** When a user interacts with a card or button, a soft \"Ambient Shadow\" is applied (Y: 4, Blur: 12, Opacity: 4%, Color: Primary).\n- **Overlays:** Modals use a semi-transparent version of the primary color (10% opacity) as a backdrop blur to maintain context while focusing the user.\n\n## Components\n\n### Buttons\nPrimary buttons use the Primary Teal with white text. Secondary buttons for \"Support\" or \"Reflection\" use a ghost style with a Primary Teal border. \"Reset\" or \"Need Help\" buttons use the Terracotta color in a soft, low-saturation fill to remain approachable.\n\n### Cards\nCards are the primary vessel for information. They feature a white background, 12px rounded corners, and a subtle 1px border. No heavy shadows are allowed; use 16px-24px internal padding to give text plenty of room.\n\n### Progress Indicators\nProgress across the 42 days is visualized through a soft, continuous line or a circular ring using Primary Teal. Completed days use a solid fill, while the current day uses a pulsing stroke to denote focus.\n\n### Input Fields\nUsed for daily journaling. These should have a 12px radius and use a larger-than-standard font size (18px) to make the writing experience feel comfortable and unhurried. The focus state uses a 2px Primary Teal border.\n\n### Chips & Badges\nSmall 8px rounded badges used for \"Day Type\" (e.g., \"Easy,\" \"Challenging,\" \"Milestone\"). These use low-saturation versions of the palette to keep the focus on the content.",
+              "theme": {
+                "bodyFont": "NOTO_SANS",
+                "bodyFontFamily": "Noto Sans",
+                "colorMode": "LIGHT",
+                "colorVariant": "FIDELITY",
+                "customColor": "#2d7d8e",
+                "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fbf9f6'\n  surface-dim: '#dbdad7'\n  surface-bright: '#fbf9f6'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f3f0'\n  surface-container: '#efeeeb'\n  surface-container-high: '#eae8e5'\n  surface-container-highest: '#e4e2df'\n  on-surface: '#1b1c1a'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#30312f'\n  inverse-on-surface: '#f2f0ed'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#8d4d3e'\n  on-secondary: '#ffffff'\n  secondary-container: '#ffac99'\n  on-secondary-container: '#7a3e30'\n  tertiary: '#7f5018'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#9c682e'\n  on-tertiary-container: '#fff9f7'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#ffdad2'\n  secondary-fixed-dim: '#ffb4a3'\n  on-secondary-fixed: '#390c04'\n  on-secondary-fixed-variant: '#703628'\n  tertiary-fixed: '#ffdcbd'\n  tertiary-fixed-dim: '#faba78'\n  on-tertiary-fixed: '#2c1600'\n  on-tertiary-fixed-variant: '#683d03'\n  background: '#fbf9f6'\n  on-background: '#1b1c1a'\n  surface-variant: '#e4e2df'\ntypography:\n  display-lg:\n    fontFamily: Noto Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 52px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n  headline-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '500'\n    lineHeight: 32px\n  title-lg:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  xxl: 48px\n  gutter: 16px\n  margin-mobile: 20px\n  margin-desktop: auto\n  max-width-content: 600px\n---\n\n## Brand & Style\n\nThe design system is centered on the journey of recovery and renewal, specifically tailored for a 42-day abstinence program. The brand personality is compassionate, steady, and non-judgmental, aiming to evoke a sense of quiet confidence and emotional safety. \n\nThe aesthetic follows a **Minimalist** approach with a high degree of \"breathability.\" It avoids cluttered interfaces or aggressive gamification, opting instead for a serene environment that reduces cognitive load during high-stress moments. The UI utilizes ample whitespace, subtle tonal transitions, and high-quality typography to create a professional yet deeply empathetic user experience. By focusing on essential information?봲uch as current progress and daily reflection?봳he system guides the user along their path without overwhelming them.\n\n## Colors\n\nThe palette is designed to balance clinical reliability with human warmth. \n\n- **Primary (Teal - #2d7d8e):** Represents health, clarity, and steady growth. It is used for positive progress indicators, primary actions, and active states.\n- **Secondary (Terracotta - #d98c7a):** A gentle, earthy tone used specifically for \"supportive failure\" states, relapse check-ins, or areas requiring extra compassion. It avoids the harshness of traditional \"error red\" to prevent shame.\n- **Neutral (Off-white - #fbf9f6):** The base background color. It provides a warm, paper-like surface that is easier on the eyes than pure white.\n- **Typography:** Deep charcoal is used for primary text to ensure high legibility and Korean character clarity, while a muted slate-teal is used for secondary information.\n\n## Typography\n\nThis design system utilizes **Noto Sans** exclusively to ensure seamless bilingual support for English and Korean. The typeface is chosen for its exceptional legibility, neutral tone, and balanced weight distribution across different character sets.\n\nTypography is treated with a strict hierarchy to help users find information quickly. Large \"Display\" sizes are reserved for day-counts (e.g., \"Day 14\"), while body text is set with generous line-heights to improve readability for reflections and educational content. For Korean characters, ensure that line-heights are strictly maintained to prevent vertical crowding of complex glyphs.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **Fixed-Fluid Hybrid** model. On mobile, content is fluid with a 20px margin. On larger screens, the main content area is capped at 600px to maintain a focused, intimate reading experience suitable for personal wellness.\n\nThe spacing rhythm is built on a 4px baseline, but defaults to 16px (md) and 24px (lg) for most component grouping. High-level sections (like \"Daily Reflection\" vs \"Progress Stats\") should use 48px (xxl) vertical spacing to create a clear visual break without the need for heavy dividers.\n\n## Elevation & Depth\n\nTo maintain the minimalist and tranquil aesthetic, this design system avoids heavy drop shadows. Depth is communicated through **Tonal Layers** and extremely subtle, diffused shadows.\n\n- **Level 0 (Surface):** The background off-white (#fbf9f6).\n- **Level 1 (Cards):** Pure white (#ffffff) surfaces with a 1px stroke in a very light grey-teal (5% opacity of primary) to define edges.\n- **Level 2 (Interactive):** When a user interacts with a card or button, a soft \"Ambient Shadow\" is applied (Y: 4, Blur: 12, Opacity: 4%, Color: Primary).\n- **Overlays:** Modals use a semi-transparent version of the primary color (10% opacity) as a backdrop blur to maintain context while focusing the user.\n\n## Shapes\n\nThe shape language is defined by a consistent **12px radius** for all primary containers, including cards, input fields, and buttons. This specific \"Rounded\" setting (0.5rem base) avoids the clinical feel of sharp corners while remaining more structured and serious than full pill-shapes.\n\n- **Small elements (Chips/Badges):** Use a 4px or 8px radius to maintain scale.\n- **Large containers:** Maintain the 12px radius to ensure a cohesive visual rhythm throughout the 42-day journey.\n\n## Components\n\n### Buttons\nPrimary buttons use the Primary Teal with white text. Secondary buttons for \"Support\" or \"Reflection\" use a ghost style with a Primary Teal border. \"Reset\" or \"Need Help\" buttons use the Terracotta color in a soft, low-saturation fill to remain approachable.\n\n### Cards\nCards are the primary vessel for information. They feature a white background, 12px rounded corners, and a subtle 1px border. No heavy shadows are allowed; use 16px-24px internal padding to give text plenty of room.\n\n### Progress Indicators\nProgress across the 42 days is visualized through a soft, continuous line or a circular ring using Primary Teal. Completed days use a solid fill, while the current day uses a pulsing stroke to denote focus.\n\n### Input Fields\nUsed for daily journaling. These should have a 12px radius and use a larger-than-standard font size (18px) to make the writing experience feel comfortable and unhurried. The focus state uses a 2px Primary Teal border.\n\n### Chips & Badges\nSmall 8px rounded badges used for \"Day Type\" (e.g., \"Easy,\" \"Challenging,\" \"Milestone\"). These use low-saturation versions of the palette to keep the focus on the content.",
+                "font": "NOTO_SANS",
+                "headlineFont": "NOTO_SANS",
+                "headlineFontFamily": "Noto Sans",
+                "labelFont": "NOTO_SANS",
+                "labelFontFamily": "Noto Sans",
+                "namedColors": {
+                  "background": "#fbf9f6",
+                  "error": "#ba1a1a",
+                  "error_container": "#ffdad6",
+                  "inverse_on_surface": "#f2f0ed",
+                  "inverse_primary": "#87d2e4",
+                  "inverse_surface": "#30312f",
+                  "on_background": "#1b1c1a",
+                  "on_error": "#ffffff",
+                  "on_error_container": "#93000a",
+                  "on_primary": "#ffffff",
+                  "on_primary_container": "#f3fcff",
+                  "on_primary_fixed": "#001f26",
+                  "on_primary_fixed_variant": "#004e5b",
+                  "on_secondary": "#ffffff",
+                  "on_secondary_container": "#7a3e30",
+                  "on_secondary_fixed": "#390c04",
+                  "on_secondary_fixed_variant": "#703628",
+                  "on_surface": "#1b1c1a",
+                  "on_surface_variant": "#3f484b",
+                  "on_tertiary": "#ffffff",
+                  "on_tertiary_container": "#fff9f7",
+                  "on_tertiary_fixed": "#2c1600",
+                  "on_tertiary_fixed_variant": "#683d03",
+                  "outline": "#6f797c",
+                  "outline_variant": "#bec8cb",
+                  "primary": "#006474",
+                  "primary_container": "#2d7d8e",
+                  "primary_fixed": "#a9edff",
+                  "primary_fixed_dim": "#87d2e4",
+                  "secondary": "#8d4d3e",
+                  "secondary_container": "#ffac99",
+                  "secondary_fixed": "#ffdad2",
+                  "secondary_fixed_dim": "#ffb4a3",
+                  "surface": "#fbf9f6",
+                  "surface_bright": "#fbf9f6",
+                  "surface_container": "#efeeeb",
+                  "surface_container_high": "#eae8e5",
+                  "surface_container_highest": "#e4e2df",
+                  "surface_container_low": "#f5f3f0",
+                  "surface_container_lowest": "#ffffff",
+                  "surface_dim": "#dbdad7",
+                  "surface_tint": "#086878",
+                  "surface_variant": "#e4e2df",
+                  "tertiary": "#7f5018",
+                  "tertiary_container": "#9c682e",
+                  "tertiary_fixed": "#ffdcbd",
+                  "tertiary_fixed_dim": "#faba78"
+                },
+                "overrideNeutralColor": "#fbf9f6",
+                "overridePrimaryColor": "#2d7d8e",
+                "overrideSecondaryColor": "#d98c7a",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "base": "4px",
+                  "gutter": "16px",
+                  "lg": "24px",
+                  "margin-desktop": "auto",
+                  "margin-mobile": "20px",
+                  "max-width-content": "600px",
+                  "md": "16px",
+                  "sm": "8px",
+                  "xl": "32px",
+                  "xs": "4px",
+                  "xxl": "48px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "display-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "40px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "52px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "32px",
+                    "fontWeight": "600",
+                    "lineHeight": "40px"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "32px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "24px",
+                    "fontWeight": "500",
+                    "lineHeight": "32px"
+                  },
+                  "label-md": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.01em",
+                    "lineHeight": "20px"
+                  },
+                  "label-sm": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "12px",
+                    "fontWeight": "500",
+                    "lineHeight": "16px"
+                  },
+                  "title-lg": {
+                    "fontFamily": "Noto Sans",
+                    "fontSize": "20px",
+                    "fontWeight": "500",
+                    "lineHeight": "28px"
+                  }
+                }
+              }
+            },
+            "name": "assets/17216cc1aec44f948b10feedb97bd096",
+            "version": "1"
+          },
+          "deviceType": "MOBILE",
+          "generatedBy": "figaro_agent",
+          "height": "1768",
+          "htmlCode": {
+            "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2Y0ZTU2ZDY1YjlkOTQyODRhZjdkMGE4NzY4MjI5NGI3EgsSBxDDmojUnh8YAZIBIwoKcHJvamVjdF9pZBIVQhMzNjI4MDgwNzMzMDI4MDgyMDY4&filename=&opi=96797242",
+            "mimeType": "text/html",
+            "name": "projects/3628080733028082068/files/891b86a1c3de4818ac6433096975cbc1"
+          },
+          "id": "d73fad4e98784355a1f4c67b2a51df78",
+          "name": "projects/3628080733028082068/screens/d73fad4e98784355a1f4c67b2a51df78",
+          "prompt": "Quivow empty state home screen. Features the illustration {{DATA:IMAGE:IMAGE_18}} centered as a calm focal point. Message text: '?꾩쭅 吏꾪뻾 以묒씤 梨뚮┛吏媛 ?놁뼱?? (No active challenge yet). Primary CTA button below the message: '梨뚮┛吏 ?쒖옉' (Start Challenge) using primary teal #2d7d8e. The layout is minimal and clean on a warm off-white background. Includes the shared TopAppBar '怨좎슂???ъ젙' and BottomNavBar with labels: ?? ?댁젙?? 湲곕줉, ?ㅼ젙. Portrait mobile 390px. Supportive wellness tone.\n## Available Images\nYou MUST include the following images in this design. You must reference them\nby putting their exact placeholder IDs in `src` attributes or CSS\n`background-image` rules. Do NOT use external URLs or generate new\nplaceholders. Preserve these IDs exactly as written. Read each image's\nDescription to understand its subject, intended section, and visual role.\n\n- {{DATA:IMAGE:IMAGE_18}}\n  Alt Text: A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.\n  Description: A minimalist, calm, and abstract circle illustration for a wellness app empty state. Soft teal and mint green gradients with a subtle, thin outline. Centered on a warm off-white background. The style is clean, modern, and tranquil. No text, no people. High-quality digital art.\n  Dimensions: 1024x1024\n  Aspect Ratio: 1.00\n",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "DESIGN",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ujggDYb2uy8NKSpcFh-TlJWYIkSpqAmTan-rdNTzJUCMY56D79Nx6SPCAHW5Naou0bXB7JheOCcDlPz7_bg1IwWcR5G41yP3p5Y1oOBzN6QmZ-IhhcTI__oOnwqQSmQwGyijiiQDU8kQtjJBzbH1scBOIs5RVj71-5sBHesMA8XqdCFiAmCa_Rs7x0KdQG1lkjk8Y5BhAk7BpzZv3hkIz8aYInsfMhvOPsZSVXwqzveUOli3yLMlBi1vHE",
+            "name": "projects/3628080733028082068/files/54299fe252194b7db0fdcb4862580a66"
+          },
+          "theme": {
+            "bodyFont": "NOTO_SANS",
+            "bodyFontFamily": "Noto Sans",
+            "colorMode": "LIGHT",
+            "colorVariant": "FIDELITY",
+            "customColor": "#2d7d8e",
+            "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fbf9f6'\n  surface-dim: '#dbdad7'\n  surface-bright: '#fbf9f6'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f3f0'\n  surface-container: '#efeeeb'\n  surface-container-high: '#eae8e5'\n  surface-container-highest: '#e4e2df'\n  on-surface: '#1b1c1a'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#30312f'\n  inverse-on-surface: '#f2f0ed'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#8d4d3e'\n  on-secondary: '#ffffff'\n  secondary-container: '#ffac99'\n  on-secondary-container: '#7a3e30'\n  tertiary: '#7f5018'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#9c682e'\n  on-tertiary-container: '#fff9f7'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#ffdad2'\n  secondary-fixed-dim: '#ffb4a3'\n  on-secondary-fixed: '#390c04'\n  on-secondary-fixed-variant: '#703628'\n  tertiary-fixed: '#ffdcbd'\n  tertiary-fixed-dim: '#faba78'\n  on-tertiary-fixed: '#2c1600'\n  on-tertiary-fixed-variant: '#683d03'\n  background: '#fbf9f6'\n  on-background: '#1b1c1a'\n  surface-variant: '#e4e2df'\ntypography:\n  display-lg:\n    fontFamily: Noto Sans\n    fontSize: 40px\n    fontWeight: '700'\n    lineHeight: 52px\n    letterSpacing: -0.02em\n  headline-lg:\n    fontFamily: Noto Sans\n    fontSize: 32px\n    fontWeight: '600'\n    lineHeight: 40px\n  headline-lg-mobile:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  headline-md:\n    fontFamily: Noto Sans\n    fontSize: 24px\n    fontWeight: '500'\n    lineHeight: 32px\n  title-lg:\n    fontFamily: Noto Sans\n    fontSize: 20px\n    fontWeight: '500'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Noto Sans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: Noto Sans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: Noto Sans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: Noto Sans\n    fontSize: 12px\n    fontWeight: '500'\n    lineHeight: 16px\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  base: 4px\n  xs: 4px\n  sm: 8px\n  md: 16px\n  lg: 24px\n  xl: 32px\n  xxl: 48px\n  gutter: 16px\n  margin-mobile: 20px\n  margin-desktop: auto\n  max-width-content: 600px\n---\n\n## Brand & Style\n\nThe design system is centered on the journey of recovery and renewal, specifically tailored for a 42-day abstinence program. The brand personality is compassionate, steady, and non-judgmental, aiming to evoke a sense of quiet confidence and emotional safety. \n\nThe aesthetic follows a **Minimalist** approach with a high degree of \"breathability.\" It avoids cluttered interfaces or aggressive gamification, opting instead for a serene environment that reduces cognitive load during high-stress moments. The UI utilizes ample whitespace, subtle tonal transitions, and high-quality typography to create a professional yet deeply empathetic user experience. By focusing on essential information?봲uch as current progress and daily reflection?봳he system guides the user along their path without overwhelming them.\n\n## Colors\n\nThe palette is designed to balance clinical reliability with human warmth. \n\n- **Primary (Teal - #2d7d8e):** Represents health, clarity, and steady growth. It is used for positive progress indicators, primary actions, and active states.\n- **Secondary (Terracotta - #d98c7a):** A gentle, earthy tone used specifically for \"supportive failure\" states, relapse check-ins, or areas requiring extra compassion. It avoids the harshness of traditional \"error red\" to prevent shame.\n- **Neutral (Off-white - #fbf9f6):** The base background color. It provides a warm, paper-like surface that is easier on the eyes than pure white.\n- **Typography:** Deep charcoal is used for primary text to ensure high legibility and Korean character clarity, while a muted slate-teal is used for secondary information.\n\n## Typography\n\nThis design system utilizes **Noto Sans** exclusively to ensure seamless bilingual support for English and Korean. The typeface is chosen for its exceptional legibility, neutral tone, and balanced weight distribution across different character sets.\n\nTypography is treated with a strict hierarchy to help users find information quickly. Large \"Display\" sizes are reserved for day-counts (e.g., \"Day 14\"), while body text is set with generous line-heights to improve readability for reflections and educational content. For Korean characters, ensure that line-heights are strictly maintained to prevent vertical crowding of complex glyphs.\n\n## Layout & Spacing\n\nThe layout philosophy follows a **Fixed-Fluid Hybrid** model. On mobile, content is fluid with a 20px margin. On larger screens, the main content area is capped at 600px to maintain a focused, intimate reading experience suitable for personal wellness.\n\nThe spacing rhythm is built on a 4px baseline, but defaults to 16px (md) and 24px (lg) for most component grouping. High-level sections (like \"Daily Reflection\" vs \"Progress Stats\") should use 48px (xxl) vertical spacing to create a clear visual break without the need for heavy dividers.\n\n## Elevation & Depth\n\nTo maintain the minimalist and tranquil aesthetic, this design system avoids heavy drop shadows. Depth is communicated through **Tonal Layers** and extremely subtle, diffused shadows.\n\n- **Level 0 (Surface):** The background off-white (#fbf9f6).\n- **Level 1 (Cards):** Pure white (#ffffff) surfaces with a 1px stroke in a very light grey-teal (5% opacity of primary) to define edges.\n- **Level 2 (Interactive):** When a user interacts with a card or button, a soft \"Ambient Shadow\" is applied (Y: 4, Blur: 12, Opacity: 4%, Color: Primary).\n- **Overlays:** Modals use a semi-transparent version of the primary color (10% opacity) as a backdrop blur to maintain context while focusing the user.\n\n## Shapes\n\nThe shape language is defined by a consistent **12px radius** for all primary containers, including cards, input fields, and buttons. This specific \"Rounded\" setting (0.5rem base) avoids the clinical feel of sharp corners while remaining more structured and serious than full pill-shapes.\n\n- **Small elements (Chips/Badges):** Use a 4px or 8px radius to maintain scale.\n- **Large containers:** Maintain the 12px radius to ensure a cohesive visual rhythm throughout the 42-day journey.\n\n## Components\n\n### Buttons\nPrimary buttons use the Primary Teal with white text. Secondary buttons for \"Support\" or \"Reflection\" use a ghost style with a Primary Teal border. \"Reset\" or \"Need Help\" buttons use the Terracotta color in a soft, low-saturation fill to remain approachable.\n\n### Cards\nCards are the primary vessel for information. They feature a white background, 12px rounded corners, and a subtle 1px border. No heavy shadows are allowed; use 16px-24px internal padding to give text plenty of room.\n\n### Progress Indicators\nProgress across the 42 days is visualized through a soft, continuous line or a circular ring using Primary Teal. Completed days use a solid fill, while the current day uses a pulsing stroke to denote focus.\n\n### Input Fields\nUsed for daily journaling. These should have a 12px radius and use a larger-than-standard font size (18px) to make the writing experience feel comfortable and unhurried. The focus state uses a 2px Primary Teal border.\n\n### Chips & Badges\nSmall 8px rounded badges used for \"Day Type\" (e.g., \"Easy,\" \"Challenging,\" \"Milestone\"). These use low-saturation versions of the palette to keep the focus on the content.",
+            "font": "NOTO_SANS",
+            "headlineFont": "NOTO_SANS",
+            "headlineFontFamily": "Noto Sans",
+            "labelFont": "NOTO_SANS",
+            "labelFontFamily": "Noto Sans",
+            "namedColors": {
+              "background": "#fbf9f6",
+              "error": "#ba1a1a",
+              "error_container": "#ffdad6",
+              "inverse_on_surface": "#f2f0ed",
+              "inverse_primary": "#87d2e4",
+              "inverse_surface": "#30312f",
+              "on_background": "#1b1c1a",
+              "on_error": "#ffffff",
+              "on_error_container": "#93000a",
+              "on_primary": "#ffffff",
+              "on_primary_container": "#f3fcff",
+              "on_primary_fixed": "#001f26",
+              "on_primary_fixed_variant": "#004e5b",
+              "on_secondary": "#ffffff",
+              "on_secondary_container": "#7a3e30",
+              "on_secondary_fixed": "#390c04",
+              "on_secondary_fixed_variant": "#703628",
+              "on_surface": "#1b1c1a",
+              "on_surface_variant": "#3f484b",
+              "on_tertiary": "#ffffff",
+              "on_tertiary_container": "#fff9f7",
+              "on_tertiary_fixed": "#2c1600",
+              "on_tertiary_fixed_variant": "#683d03",
+              "outline": "#6f797c",
+              "outline_variant": "#bec8cb",
+              "primary": "#006474",
+              "primary_container": "#2d7d8e",
+              "primary_fixed": "#a9edff",
+              "primary_fixed_dim": "#87d2e4",
+              "secondary": "#8d4d3e",
+              "secondary_container": "#ffac99",
+              "secondary_fixed": "#ffdad2",
+              "secondary_fixed_dim": "#ffb4a3",
+              "surface": "#fbf9f6",
+              "surface_bright": "#fbf9f6",
+              "surface_container": "#efeeeb",
+              "surface_container_high": "#eae8e5",
+              "surface_container_highest": "#e4e2df",
+              "surface_container_low": "#f5f3f0",
+              "surface_container_lowest": "#ffffff",
+              "surface_dim": "#dbdad7",
+              "surface_tint": "#086878",
+              "surface_variant": "#e4e2df",
+              "tertiary": "#7f5018",
+              "tertiary_container": "#9c682e",
+              "tertiary_fixed": "#ffdcbd",
+              "tertiary_fixed_dim": "#faba78"
+            },
+            "overrideNeutralColor": "#fbf9f6",
+            "overridePrimaryColor": "#2d7d8e",
+            "overrideSecondaryColor": "#d98c7a",
+            "roundness": "ROUND_EIGHT",
+            "spacing": {
+              "base": "4px",
+              "gutter": "16px",
+              "lg": "24px",
+              "margin-desktop": "auto",
+              "margin-mobile": "20px",
+              "max-width-content": "600px",
+              "md": "16px",
+              "sm": "8px",
+              "xl": "32px",
+              "xs": "4px",
+              "xxl": "48px"
+            },
+            "spacingScale": 2,
+            "typography": {
+              "body-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "28px"
+              },
+              "body-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "display-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "40px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.02em",
+                "lineHeight": "52px"
+              },
+              "headline-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "32px",
+                "fontWeight": "600",
+                "lineHeight": "40px"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "lineHeight": "32px"
+              },
+              "headline-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "24px",
+                "fontWeight": "500",
+                "lineHeight": "32px"
+              },
+              "label-md": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "letterSpacing": "0.01em",
+                "lineHeight": "20px"
+              },
+              "label-sm": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "12px",
+                "fontWeight": "500",
+                "lineHeight": "16px"
+              },
+              "title-lg": {
+                "fontFamily": "Noto Sans",
+                "fontSize": "20px",
+                "fontWeight": "500",
+                "lineHeight": "28px"
+              }
+            }
+          },
+          "title": "??- 梨뚮┛吏 ?놁쓬 (Empty State)",
+          "width": "780",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 2
+      }
+    ],
+    "notes": [],
+    "followUp": {
+      "screenIds": [
+        "a20a672739174ead83040de3f1756135",
+        "d73fad4e98784355a1f4c67b2a51df78"
+      ],
+      "getCommand": "stitch screen get --project-id 3628080733028082068 --screen-id a20a672739174ead83040de3f1756135 --screen-id d73fad4e98784355a1f4c67b2a51df78 --include-html --include-image --json"
+    }
+  }
+}

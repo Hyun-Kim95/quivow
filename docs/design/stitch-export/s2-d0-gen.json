@@ -1,0 +1,336 @@
+﻿{
+  "ok": true,
+  "data": {
+    "kind": "generate",
+    "projectId": "3628080733028082068",
+    "count": 2,
+    "messages": [
+      "I've created the Day 0 home screen for your journey.\n\n### Design Highlights:\n- **Starting Visualization**: Generated a new silhouette hero (A minimalist, gender-neutral human silhouette centered on a soft, off-white background. The body is almost entirely filled (about 95%) with a murky, desaturated purple-brown-green gradient with subtle vein-like textures and tiny bubbles, representing an initial toxic state. Only the very tips of the feet are a clear, calm teal. A very small, subtle 'drip' or flow of murky color is just beginning to emerge from under the feet. High-quality digital art, wellness and therapeutic aesthetic, clean lines, tranquil but somber mood. No horror elements. Matches the style of {{DATA:IMAGE:IMAGE_6}}.) showing the body almost fully filled with murky toxins, representing the initial state at Day 0.\n- **Immediate Stats**: Configured the dashboard cards to show your starting point (**D+0**) and the full goal ahead (**42 days remaining**).\n- **Supportive Copy**: Included a specific encouraging quote for new beginnings: *\"?덈줈???쒖옉???꾪븳 ?뱀떊??泥?嫄몄쓬???묒썝?⑸땲??\"* (We support your first step toward a new beginning).\n- **Continuity**: Maintained the localized Korean navigation (**?? ?댁젙?? 湲곕줉, ?ㅼ젙**) and the therapeutic teal palette to ensure a consistent experience from day one.\n\nThe layout focuses on providing a clear visual representation of the challenge ahead while keeping the atmosphere hopeful and wellness-oriented."
+    ],
+    "items": [
+      {
+        "id": "ce51482913654e0d9f585d595e0bf8bb",
+        "screenId": "ce51482913654e0d9f585d595e0bf8bb",
+        "projectId": "3628080733028082068",
+        "title": "A minimalist, gender-neutral human silhouette centered on a soft, off-white background. The body is almost entirely filled (about 95%) with a murky, desaturated purple-brown-green gradient with subtle vein-like textures and tiny bubbles, representing an initial toxic state. Only the very tips of the feet are a clear, calm teal. A very small, subtle 'drip' or flow of murky color is just beginning to emerge from under the feet. High-quality digital art, wellness and therapeutic aesthetic, clean lines, tranquil but somber mood. No horror elements. Matches the style of {{DATA:IMAGE:IMAGE_6}}.",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiH2cp9btg2Hre_J1ZhdEND2L35ChC-yP7cQNWmKR7D99BciLE324NHYFc1VqYzPXbkzOJhr-NvXHRdZkLwYIcYMtm4CU_jfaGzY0ojkdOUdTZksIvTgeBBahPpfp9DFd6-bNcbDyTl7AXHZ_sr6_m10m7WbUsaWR8ObC4Da78mAND6eaSul3exk0aqaINB97fgHbgPRJVIsXvYtHbxc84btnpAV0J0mx6POTk5D43ovV_BN4Var1ovRYE",
+        "data": {
+          "generatedBy": "interactive_ui_controller",
+          "height": "1024",
+          "id": "ce51482913654e0d9f585d595e0bf8bb",
+          "name": "projects/3628080733028082068/screens/ce51482913654e0d9f585d595e0bf8bb",
+          "prompt": "A minimalist, gender-neutral human silhouette centered on a soft, off-white background. The body is almost entirely filled (about 95%) with a murky, desaturated purple-brown-green gradient with subtle vein-like textures and tiny bubbles, representing an initial toxic state. Only the very tips of the feet are a clear, calm teal. A very small, subtle 'drip' or flow of murky color is just beginning to emerge from under the feet. High-quality digital art, wellness and therapeutic aesthetic, clean lines, tranquil but somber mood. No horror elements. Matches the style of {{DATA:IMAGE:IMAGE_6}}.",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "IMAGE",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0uiH2cp9btg2Hre_J1ZhdEND2L35ChC-yP7cQNWmKR7D99BciLE324NHYFc1VqYzPXbkzOJhr-NvXHRdZkLwYIcYMtm4CU_jfaGzY0ojkdOUdTZksIvTgeBBahPpfp9DFd6-bNcbDyTl7AXHZ_sr6_m10m7WbUsaWR8ObC4Da78mAND6eaSul3exk0aqaINB97fgHbgPRJVIsXvYtHbxc84btnpAV0J0mx6POTk5D43ovV_BN4Var1ovRYE",
+            "name": "projects/3628080733028082068/files/bfe7308ed5ea494e9495ec21f44bc590"
+          },
+          "theme": {},
+          "title": "A minimalist, gender-neutral human silhouette centered on a soft, off-white background. The body is almost entirely filled (about 95%) with a murky, desaturated purple-brown-green gradient with subtle vein-like textures and tiny bubbles, representing an initial toxic state. Only the very tips of the feet are a clear, calm teal. A very small, subtle 'drip' or flow of murky color is just beginning to emerge from under the feet. High-quality digital art, wellness and therapeutic aesthetic, clean lines, tranquil but somber mood. No horror elements. Matches the style of {{DATA:IMAGE:IMAGE_6}}.",
+          "width": "1024",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 1
+      },
+      {
+        "id": "1f5e5db64de044e880b27d65c1cacab0",
+        "screenId": "1f5e5db64de044e880b27d65c1cacab0",
+        "projectId": "3628080733028082068",
+        "title": "湲덉＜ ???붾㈃ (D+0) - ?쒖옉",
+        "htmlUrl": null,
+        "imageUrl": "https://lh3.googleusercontent.com/aida/ADBb0ug8xsD3KS4EIw0UNlku9CpfAkqjiotr9DnMP5H5NMKEudWQow9Eeyv198sJo1VLgwfBUt_X5hPH6g2XhOHY27_2rI4WvZjBReuqJLBfBbe62UgiV9HvJ3NTaye_E5xebrBWrKSLF0ydhMHZX_7sN3RfpPWVpIt2bDmUJ47F_LVP7dXJt4ruGl_ZG5tYCklDly0KlopflfGaBamFLfNrnLU1ie8XTDoJ0XqR-9hp5rp3B5GrwKnhGSmD9J4",
+        "data": {
+          "designSystem": {
+            "designSystem": {
+              "displayName": "Tranquil Path",
+              "styleGuidelines": "## Brand & Style\n\nThe design system is centered on the concept of \"clarity through calmness.\" Designed for a 42-day sobriety journey, the visual language avoids the clinical or punitive aesthetic often found in habit-tracking apps. Instead, it adopts a **Modern Minimalist** style with **Soft Modern** influences, emphasizing high legibility and an atmosphere of quiet support.\n\nThe interface prioritizes psychological safety. By utilizing generous negative space and a soft color palette, the design system reduces cognitive load and creates a \"digital sanctuary.\" The goal is to evoke a sense of progress that feels steady and grounded rather than urgent or high-pressure.\n\n## Layout & Spacing\n\nThis design system employs a **Fluid Grid** focused on mobile-first constraints. The layout philosophy is \"breathing room,\" utilizing wide 24px horizontal margins to prevent content from feeling cramped. \n\nThe vertical rhythm is strictly based on an 8px modular scale. Components are grouped using proximity; related items have a 16px gap, while distinct sections are separated by 32px or more. This intentional use of white space guides the user's eye naturally through the daily check-in flow without the need for heavy dividers.\n\n## Elevation & Depth\n\nHierarchy is established primarily through **Tonal Layers** rather than heavy shadows. Surfaces are stacked using subtle shifts in background color (e.g., a white card on a Warm Gray background).\n\nWhere depth is necessary to indicate interactivity, the design system uses **Ambient Shadows**. These are extra-diffused (20px-30px blur), low-opacity (5-8%), and tinted with the Primary Teal color to ensure they feel integrated into the environment rather than \"floating\" above it. Physicality is suggested by soft, barely-there blurs that mimic a gentle light source from directly above.\n\n## Components\n\n### Buttons\nPrimary buttons are high-contrast Teal with white text, utilizing a pill-shaped form. Secondary buttons use a Soft Mint background with Teal text, conveying a lower level of urgency.\n\n### Cards\nCards are the primary container for daily content. They feature a white background, 16px corner radius, and a very faint ambient shadow. Borders should be avoided; use color contrast against the Warm Gray background to define edges.\n\n### Progress Indicators\nThe 42-day journey should be represented by a circular or organic \"path\" tracker. Completed days use a Soft Mint fill, while the current day pulsates gently with a desaturated Teal.\n\n### Input Fields\nInputs use a \"Soft Well\" style?봪ightly tinted Warm Gray backgrounds with a 12px radius. When focused, the border transitions to a 2px Teal stroke to provide clear feedback.\n\n### Chips & Tags\nUsed for mood tracking or tagging triggers. These should be small, pill-shaped elements with desaturated pastel backgrounds that correspond to the emotional state they represent.",
+              "theme": {
+                "bodyFont": "NOTO_SANS",
+                "bodyFontFamily": "Noto Sans",
+                "colorMode": "LIGHT",
+                "colorVariant": "FIDELITY",
+                "customColor": "#2d7d8e",
+                "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fbf9f6'\n  surface-dim: '#dbdad7'\n  surface-bright: '#fbf9f6'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f3f0'\n  surface-container: '#efeeeb'\n  surface-container-high: '#eae8e5'\n  surface-container-highest: '#e4e2df'\n  on-surface: '#1b1c1a'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#30312f'\n  inverse-on-surface: '#f2f0ed'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#40665b'\n  on-secondary: '#ffffff'\n  secondary-container: '#bfe8db'\n  on-secondary-container: '#446a5f'\n  tertiary: '#88493a'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#a56151'\n  on-tertiary-container: '#fff9f8'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#c2ebde'\n  secondary-fixed-dim: '#a6cfc2'\n  on-secondary-fixed: '#00201a'\n  on-secondary-fixed-variant: '#284d44'\n  tertiary-fixed: '#ffdad2'\n  tertiary-fixed-dim: '#ffb4a3'\n  on-tertiary-fixed: '#390c04'\n  on-tertiary-fixed-variant: '#703628'\n  background: '#fbf9f6'\n  on-background: '#1b1c1a'\n  surface-variant: '#e4e2df'\ntypography:\n  headline-lg:\n    fontFamily: notoSans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: notoSans\n    fontSize: 28px\n    fontWeight: '700'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: notoSans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: notoSans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: notoSans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: notoSans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: notoSans\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-padding: 24px\n  element-gap: 16px\n  section-margin: 32px\n---\n\n## Brand & Style\n\nThe design system is centered on the concept of \"clarity through calmness.\" Designed for a 42-day sobriety journey, the visual language avoids the clinical or punitive aesthetic often found in habit-tracking apps. Instead, it adopts a **Modern Minimalist** style with **Soft Modern** influences, emphasizing high legibility and an atmosphere of quiet support.\n\nThe interface prioritizes psychological safety. By utilizing generous negative space and a soft color palette, the design system reduces cognitive load and creates a \"digital sanctuary.\" The goal is to evoke a sense of progress that feels steady and grounded rather than urgent or high-pressure.\n\n## Colors\n\nThe palette is anchored by **Calm Teal (#2D7D8E)**, used for primary actions and progress indicators to represent clarity and peace. **Soft Mint** serves as a secondary accent for success states and background fills, reinforcing the theme of growth.\n\nTo handle \"failure\" or missed days without introducing anxiety, this design system utilizes a **Gentle Terracotta (#D98C7A)**. This color is intentionally desaturated to remain distinct and informative without being aggressive or judgmental. The background environment is built on **Warm Gray (#F2F0ED)** and off-whites, providing a softer experience for the eyes than pure high-contrast white.\n\n## Typography\n\nThe design system utilizes **Noto Sans** for its universal accessibility and clean, modern structure. The typographic scale is generous, favoring larger body text sizes to ensure readability for users who may be experiencing stress or fatigue. \n\nHeadlines use a tighter letter-spacing and heavier weights to provide clear landmarks within the app, while body text maintains a comfortable line height (1.5x) to facilitate easy reading of supportive content and daily reflections.\n\n## Layout & Spacing\n\nThis design system employs a **Fluid Grid** focused on mobile-first constraints. The layout philosophy is \"breathing room,\" utilizing wide 24px horizontal margins to prevent content from feeling cramped. \n\nThe vertical rhythm is strictly based on an 8px modular scale. Components are grouped using proximity; related items have a 16px gap, while distinct sections are separated by 32px or more. This intentional use of white space guides the user's eye naturally through the daily check-in flow without the need for heavy dividers.\n\n## Elevation & Depth\n\nHierarchy is established primarily through **Tonal Layers** rather than heavy shadows. Surfaces are stacked using subtle shifts in background color (e.g., a white card on a Warm Gray background).\n\nWhere depth is necessary to indicate interactivity, the design system uses **Ambient Shadows**. These are extra-diffused (20px-30px blur), low-opacity (5-8%), and tinted with the Primary Teal color to ensure they feel integrated into the environment rather than \"floating\" above it. Physicality is suggested by soft, barely-there blurs that mimic a gentle light source from directly above.\n\n## Shapes\n\nThe shape language is defined by large, inviting radii. The standard corner radius is **16px (rounded-lg)**, creating a friendly and \"squishy\" feel that removes any sense of sharpness or hostility. \n\nProgress bars and buttons should utilize even larger radii (up to 32px or fully pill-shaped) to reinforce the tactile, supportive nature of the UI. This consistency in rounding helps unify disparate elements like photo uploads, daily cards, and input fields.\n\n## Components\n\n### Buttons\nPrimary buttons are high-contrast Teal with white text, utilizing a pill-shaped form. Secondary buttons use a Soft Mint background with Teal text, conveying a lower level of urgency.\n\n### Cards\nCards are the primary container for daily content. They feature a white background, 16px corner radius, and a very faint ambient shadow. Borders should be avoided; use color contrast against the Warm Gray background to define edges.\n\n### Progress Indicators\nThe 42-day journey should be represented by a circular or organic \"path\" tracker. Completed days use a Soft Mint fill, while the current day pulsates gently with a desaturated Teal.\n\n### Input Fields\nInputs use a \"Soft Well\" style?봪ightly tinted Warm Gray backgrounds with a 12px radius. When focused, the border transitions to a 2px Teal stroke to provide clear feedback.\n\n### Chips & Tags\nUsed for mood tracking or tagging triggers. These should be small, pill-shaped elements with desaturated pastel backgrounds that correspond to the emotional state they represent.",
+                "font": "NOTO_SANS",
+                "headlineFont": "NOTO_SANS",
+                "headlineFontFamily": "Noto Sans",
+                "labelFont": "NOTO_SANS",
+                "labelFontFamily": "Noto Sans",
+                "namedColors": {
+                  "background": "#fbf9f6",
+                  "error": "#ba1a1a",
+                  "error_container": "#ffdad6",
+                  "inverse_on_surface": "#f2f0ed",
+                  "inverse_primary": "#87d2e4",
+                  "inverse_surface": "#30312f",
+                  "on_background": "#1b1c1a",
+                  "on_error": "#ffffff",
+                  "on_error_container": "#93000a",
+                  "on_primary": "#ffffff",
+                  "on_primary_container": "#f3fcff",
+                  "on_primary_fixed": "#001f26",
+                  "on_primary_fixed_variant": "#004e5b",
+                  "on_secondary": "#ffffff",
+                  "on_secondary_container": "#446a5f",
+                  "on_secondary_fixed": "#00201a",
+                  "on_secondary_fixed_variant": "#284d44",
+                  "on_surface": "#1b1c1a",
+                  "on_surface_variant": "#3f484b",
+                  "on_tertiary": "#ffffff",
+                  "on_tertiary_container": "#fff9f8",
+                  "on_tertiary_fixed": "#390c04",
+                  "on_tertiary_fixed_variant": "#703628",
+                  "outline": "#6f797c",
+                  "outline_variant": "#bec8cb",
+                  "primary": "#006474",
+                  "primary_container": "#2d7d8e",
+                  "primary_fixed": "#a9edff",
+                  "primary_fixed_dim": "#87d2e4",
+                  "secondary": "#40665b",
+                  "secondary_container": "#bfe8db",
+                  "secondary_fixed": "#c2ebde",
+                  "secondary_fixed_dim": "#a6cfc2",
+                  "surface": "#fbf9f6",
+                  "surface_bright": "#fbf9f6",
+                  "surface_container": "#efeeeb",
+                  "surface_container_high": "#eae8e5",
+                  "surface_container_highest": "#e4e2df",
+                  "surface_container_low": "#f5f3f0",
+                  "surface_container_lowest": "#ffffff",
+                  "surface_dim": "#dbdad7",
+                  "surface_tint": "#086878",
+                  "surface_variant": "#e4e2df",
+                  "tertiary": "#88493a",
+                  "tertiary_container": "#a56151",
+                  "tertiary_fixed": "#ffdad2",
+                  "tertiary_fixed_dim": "#ffb4a3"
+                },
+                "overrideNeutralColor": "#f2f0ed",
+                "overridePrimaryColor": "#2d7d8e",
+                "overrideSecondaryColor": "#b9e2d5",
+                "overrideTertiaryColor": "#d98c7a",
+                "roundness": "ROUND_EIGHT",
+                "spacing": {
+                  "container-padding": "24px",
+                  "element-gap": "16px",
+                  "section-margin": "32px",
+                  "unit": "8px"
+                },
+                "spacingScale": 2,
+                "typography": {
+                  "body-lg": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "18px",
+                    "fontWeight": "400",
+                    "lineHeight": "28px"
+                  },
+                  "body-md": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "16px",
+                    "fontWeight": "400",
+                    "lineHeight": "24px"
+                  },
+                  "headline-lg": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "32px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.02em",
+                    "lineHeight": "40px"
+                  },
+                  "headline-lg-mobile": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "28px",
+                    "fontWeight": "700",
+                    "letterSpacing": "-0.01em",
+                    "lineHeight": "36px"
+                  },
+                  "headline-md": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "24px",
+                    "fontWeight": "600",
+                    "lineHeight": "32px"
+                  },
+                  "label-md": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "14px",
+                    "fontWeight": "500",
+                    "letterSpacing": "0.01em",
+                    "lineHeight": "20px"
+                  },
+                  "label-sm": {
+                    "fontFamily": "notoSans",
+                    "fontSize": "12px",
+                    "fontWeight": "600",
+                    "letterSpacing": "0.05em",
+                    "lineHeight": "16px"
+                  }
+                }
+              }
+            },
+            "name": "assets/e54251ceba4f49fe91c6320e505c5d50",
+            "version": "1"
+          },
+          "deviceType": "MOBILE",
+          "generatedBy": "figaro_agent",
+          "height": "1864",
+          "htmlCode": {
+            "downloadUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzExNDdkOWYxMjgzOTRlNThhZTM0NDJlMTJjOGViZTFjEgsSBxDDmojUnh8YAZIBIwoKcHJvamVjdF9pZBIVQhMzNjI4MDgwNzMzMDI4MDgyMDY4&filename=&opi=96797242",
+            "mimeType": "text/html",
+            "name": "projects/3628080733028082068/files/a2573c164d114ee98f45a2eeb641e24d"
+          },
+          "id": "1f5e5db64de044e880b27d65c1cacab0",
+          "name": "projects/3628080733028082068/screens/1f5e5db64de044e880b27d65c1cacab0",
+          "prompt": "Create a mobile abstinence app home screen for Day 0. Use the design system {{DATA:DESIGN_SYSTEM:DESIGN_SYSTEM_1}}.\n\nLayout:\n- TopAppBar: Title \"怨좎슂???ъ젙\" (Tranquil Path).\n- Hero: Large center hero using image {{DATA:IMAGE:IMAGE_11}}.\n- Badge: Overlay a small, elegant badge on the hero image or just above it with text \"?낆냼 諛곗텧\" (Toxin Release).\n- Stats: Two side-by-side cards. Card 1: \"D+0\", label \"吏꾪뻾 ?쇱닔\". Card 2: \"42??", label \"?⑥? 湲곌컙\".\n- Quote: A soft card with an encouraging quote in Korean: \"?덈줈???쒖옉???꾪븳 ?뱀떊??泥?嫄몄쓬???묒썝?⑸땲??\"\n- Action: Primary large button \"?ㅻ뒛??泥댄겕???꾨즺\". Secondary button \"?ㅽ뙣 湲곕줉\" (matches style of {{DATA:SCREEN:SCREEN_8}}).\n- BottomNavBar: Labels \"??", \"?댁젙??", \"湲곕줉\", \"?ㅼ젙\". Icons: home, map, history, settings.\n\nStyle:\n- Background: Very soft off-white/cream (#fbf9f6).\n- Colors: Primary teal #2d7d8e for main actions and accents.\n- Typography: Clean, readable Korean sans-serif.\n- Tone: Wellness, calm, supportive.",
+          "screenMetadata": {
+            "agentType": "PRO_AGENT",
+            "status": "COMPLETE"
+          },
+          "screenType": "DESIGN",
+          "screenshot": {
+            "downloadUrl": "https://lh3.googleusercontent.com/aida/ADBb0ug8xsD3KS4EIw0UNlku9CpfAkqjiotr9DnMP5H5NMKEudWQow9Eeyv198sJo1VLgwfBUt_X5hPH6g2XhOHY27_2rI4WvZjBReuqJLBfBbe62UgiV9HvJ3NTaye_E5xebrBWrKSLF0ydhMHZX_7sN3RfpPWVpIt2bDmUJ47F_LVP7dXJt4ruGl_ZG5tYCklDly0KlopflfGaBamFLfNrnLU1ie8XTDoJ0XqR-9hp5rp3B5GrwKnhGSmD9J4",
+            "name": "projects/3628080733028082068/files/1c411327b6d1477d91cef67fa90076c1"
+          },
+          "theme": {
+            "bodyFont": "NOTO_SANS",
+            "bodyFontFamily": "Noto Sans",
+            "colorMode": "LIGHT",
+            "colorVariant": "FIDELITY",
+            "customColor": "#2d7d8e",
+            "designMd": "---\nname: Tranquil Path\ncolors:\n  surface: '#fbf9f6'\n  surface-dim: '#dbdad7'\n  surface-bright: '#fbf9f6'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f5f3f0'\n  surface-container: '#efeeeb'\n  surface-container-high: '#eae8e5'\n  surface-container-highest: '#e4e2df'\n  on-surface: '#1b1c1a'\n  on-surface-variant: '#3f484b'\n  inverse-surface: '#30312f'\n  inverse-on-surface: '#f2f0ed'\n  outline: '#6f797c'\n  outline-variant: '#bec8cb'\n  surface-tint: '#086878'\n  primary: '#006474'\n  on-primary: '#ffffff'\n  primary-container: '#2d7d8e'\n  on-primary-container: '#f3fcff'\n  inverse-primary: '#87d2e4'\n  secondary: '#40665b'\n  on-secondary: '#ffffff'\n  secondary-container: '#bfe8db'\n  on-secondary-container: '#446a5f'\n  tertiary: '#88493a'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#a56151'\n  on-tertiary-container: '#fff9f8'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#a9edff'\n  primary-fixed-dim: '#87d2e4'\n  on-primary-fixed: '#001f26'\n  on-primary-fixed-variant: '#004e5b'\n  secondary-fixed: '#c2ebde'\n  secondary-fixed-dim: '#a6cfc2'\n  on-secondary-fixed: '#00201a'\n  on-secondary-fixed-variant: '#284d44'\n  tertiary-fixed: '#ffdad2'\n  tertiary-fixed-dim: '#ffb4a3'\n  on-tertiary-fixed: '#390c04'\n  on-tertiary-fixed-variant: '#703628'\n  background: '#fbf9f6'\n  on-background: '#1b1c1a'\n  surface-variant: '#e4e2df'\ntypography:\n  headline-lg:\n    fontFamily: notoSans\n    fontSize: 32px\n    fontWeight: '700'\n    lineHeight: 40px\n    letterSpacing: -0.02em\n  headline-lg-mobile:\n    fontFamily: notoSans\n    fontSize: 28px\n    fontWeight: '700'\n    lineHeight: 36px\n    letterSpacing: -0.01em\n  headline-md:\n    fontFamily: notoSans\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n  body-lg:\n    fontFamily: notoSans\n    fontSize: 18px\n    fontWeight: '400'\n    lineHeight: 28px\n  body-md:\n    fontFamily: notoSans\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  label-md:\n    fontFamily: notoSans\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\n    letterSpacing: 0.01em\n  label-sm:\n    fontFamily: notoSans\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\nrounded:\n  sm: 0.25rem\n  DEFAULT: 0.5rem\n  md: 0.75rem\n  lg: 1rem\n  xl: 1.5rem\n  full: 9999px\nspacing:\n  unit: 8px\n  container-padding: 24px\n  element-gap: 16px\n  section-margin: 32px\n---\n\n## Brand & Style\n\nThe design system is centered on the concept of \"clarity through calmness.\" Designed for a 42-day sobriety journey, the visual language avoids the clinical or punitive aesthetic often found in habit-tracking apps. Instead, it adopts a **Modern Minimalist** style with **Soft Modern** influences, emphasizing high legibility and an atmosphere of quiet support.\n\nThe interface prioritizes psychological safety. By utilizing generous negative space and a soft color palette, the design system reduces cognitive load and creates a \"digital sanctuary.\" The goal is to evoke a sense of progress that feels steady and grounded rather than urgent or high-pressure.\n\n## Colors\n\nThe palette is anchored by **Calm Teal (#2D7D8E)**, used for primary actions and progress indicators to represent clarity and peace. **Soft Mint** serves as a secondary accent for success states and background fills, reinforcing the theme of growth.\n\nTo handle \"failure\" or missed days without introducing anxiety, this design system utilizes a **Gentle Terracotta (#D98C7A)**. This color is intentionally desaturated to remain distinct and informative without being aggressive or judgmental. The background environment is built on **Warm Gray (#F2F0ED)** and off-whites, providing a softer experience for the eyes than pure high-contrast white.\n\n## Typography\n\nThe design system utilizes **Noto Sans** for its universal accessibility and clean, modern structure. The typographic scale is generous, favoring larger body text sizes to ensure readability for users who may be experiencing stress or fatigue. \n\nHeadlines use a tighter letter-spacing and heavier weights to provide clear landmarks within the app, while body text maintains a comfortable line height (1.5x) to facilitate easy reading of supportive content and daily reflections.\n\n## Layout & Spacing\n\nThis design system employs a **Fluid Grid** focused on mobile-first constraints. The layout philosophy is \"breathing room,\" utilizing wide 24px horizontal margins to prevent content from feeling cramped. \n\nThe vertical rhythm is strictly based on an 8px modular scale. Components are grouped using proximity; related items have a 16px gap, while distinct sections are separated by 32px or more. This intentional use of white space guides the user's eye naturally through the daily check-in flow without the need for heavy dividers.\n\n## Elevation & Depth\n\nHierarchy is established primarily through **Tonal Layers** rather than heavy shadows. Surfaces are stacked using subtle shifts in background color (e.g., a white card on a Warm Gray background).\n\nWhere depth is necessary to indicate interactivity, the design system uses **Ambient Shadows**. These are extra-diffused (20px-30px blur), low-opacity (5-8%), and tinted with the Primary Teal color to ensure they feel integrated into the environment rather than \"floating\" above it. Physicality is suggested by soft, barely-there blurs that mimic a gentle light source from directly above.\n\n## Shapes\n\nThe shape language is defined by large, inviting radii. The standard corner radius is **16px (rounded-lg)**, creating a friendly and \"squishy\" feel that removes any sense of sharpness or hostility. \n\nProgress bars and buttons should utilize even larger radii (up to 32px or fully pill-shaped) to reinforce the tactile, supportive nature of the UI. This consistency in rounding helps unify disparate elements like photo uploads, daily cards, and input fields.\n\n## Components\n\n### Buttons\nPrimary buttons are high-contrast Teal with white text, utilizing a pill-shaped form. Secondary buttons use a Soft Mint background with Teal text, conveying a lower level of urgency.\n\n### Cards\nCards are the primary container for daily content. They feature a white background, 16px corner radius, and a very faint ambient shadow. Borders should be avoided; use color contrast against the Warm Gray background to define edges.\n\n### Progress Indicators\nThe 42-day journey should be represented by a circular or organic \"path\" tracker. Completed days use a Soft Mint fill, while the current day pulsates gently with a desaturated Teal.\n\n### Input Fields\nInputs use a \"Soft Well\" style?봪ightly tinted Warm Gray backgrounds with a 12px radius. When focused, the border transitions to a 2px Teal stroke to provide clear feedback.\n\n### Chips & Tags\nUsed for mood tracking or tagging triggers. These should be small, pill-shaped elements with desaturated pastel backgrounds that correspond to the emotional state they represent.",
+            "font": "NOTO_SANS",
+            "headlineFont": "NOTO_SANS",
+            "headlineFontFamily": "Noto Sans",
+            "labelFont": "NOTO_SANS",
+            "labelFontFamily": "Noto Sans",
+            "namedColors": {
+              "background": "#fbf9f6",
+              "error": "#ba1a1a",
+              "error_container": "#ffdad6",
+              "inverse_on_surface": "#f2f0ed",
+              "inverse_primary": "#87d2e4",
+              "inverse_surface": "#30312f",
+              "on_background": "#1b1c1a",
+              "on_error": "#ffffff",
+              "on_error_container": "#93000a",
+              "on_primary": "#ffffff",
+              "on_primary_container": "#f3fcff",
+              "on_primary_fixed": "#001f26",
+              "on_primary_fixed_variant": "#004e5b",
+              "on_secondary": "#ffffff",
+              "on_secondary_container": "#446a5f",
+              "on_secondary_fixed": "#00201a",
+              "on_secondary_fixed_variant": "#284d44",
+              "on_surface": "#1b1c1a",
+              "on_surface_variant": "#3f484b",
+              "on_tertiary": "#ffffff",
+              "on_tertiary_container": "#fff9f8",
+              "on_tertiary_fixed": "#390c04",
+              "on_tertiary_fixed_variant": "#703628",
+              "outline": "#6f797c",
+              "outline_variant": "#bec8cb",
+              "primary": "#006474",
+              "primary_container": "#2d7d8e",
+              "primary_fixed": "#a9edff",
+              "primary_fixed_dim": "#87d2e4",
+              "secondary": "#40665b",
+              "secondary_container": "#bfe8db",
+              "secondary_fixed": "#c2ebde",
+              "secondary_fixed_dim": "#a6cfc2",
+              "surface": "#fbf9f6",
+              "surface_bright": "#fbf9f6",
+              "surface_container": "#efeeeb",
+              "surface_container_high": "#eae8e5",
+              "surface_container_highest": "#e4e2df",
+              "surface_container_low": "#f5f3f0",
+              "surface_container_lowest": "#ffffff",
+              "surface_dim": "#dbdad7",
+              "surface_tint": "#086878",
+              "surface_variant": "#e4e2df",
+              "tertiary": "#88493a",
+              "tertiary_container": "#a56151",
+              "tertiary_fixed": "#ffdad2",
+              "tertiary_fixed_dim": "#ffb4a3"
+            },
+            "overrideNeutralColor": "#f2f0ed",
+            "overridePrimaryColor": "#2d7d8e",
+            "overrideSecondaryColor": "#b9e2d5",
+            "overrideTertiaryColor": "#d98c7a",
+            "roundness": "ROUND_EIGHT",
+            "spacing": {
+              "container-padding": "24px",
+              "element-gap": "16px",
+              "section-margin": "32px",
+              "unit": "8px"
+            },
+            "spacingScale": 2,
+            "typography": {
+              "body-lg": {
+                "fontFamily": "notoSans",
+                "fontSize": "18px",
+                "fontWeight": "400",
+                "lineHeight": "28px"
+              },
+              "body-md": {
+                "fontFamily": "notoSans",
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "24px"
+              },
+              "headline-lg": {
+                "fontFamily": "notoSans",
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.02em",
+                "lineHeight": "40px"
+              },
+              "headline-lg-mobile": {
+                "fontFamily": "notoSans",
+                "fontSize": "28px",
+                "fontWeight": "700",
+                "letterSpacing": "-0.01em",
+                "lineHeight": "36px"
+              },
+              "headline-md": {
+                "fontFamily": "notoSans",
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "lineHeight": "32px"
+              },
+              "label-md": {
+                "fontFamily": "notoSans",
+                "fontSize": "14px",
+                "fontWeight": "500",
+                "letterSpacing": "0.01em",
+                "lineHeight": "20px"
+              },
+              "label-sm": {
+                "fontFamily": "notoSans",
+                "fontSize": "12px",
+                "fontWeight": "600",
+                "letterSpacing": "0.05em",
+                "lineHeight": "16px"
+              }
+            }
+          },
+          "title": "湲덉＜ ???붾㈃ (D+0) - ?쒖옉",
+          "width": "780",
+          "projectId": "3628080733028082068"
+        },
+        "resultIndex": 2
+      }
+    ],
+    "notes": [],
+    "followUp": {
+      "screenIds": [
+        "ce51482913654e0d9f585d595e0bf8bb",
+        "1f5e5db64de044e880b27d65c1cacab0"
+      ],
+      "getCommand": "stitch screen get --project-id 3628080733028082068 --screen-id ce51482913654e0d9f585d595e0bf8bb --screen-id 1f5e5db64de044e880b27d65c1cacab0 --include-html --include-image --json"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "locale": "ko",
+  "items": [
+    {
+      "id": "q001",
+      "text": "작은 기록이 큰 변화의 시작이에요.",
+      "attribution": "윈스턴 처칠",
+      "license": "public-domain"
+    },
+    {
+      "id": "q002",
+      "text": "오늘 하루만 더, 내 페이스로 가면 돼요.",
+      "attribution": "익명",
+      "license": "public-domain"
+    },
+    {
+      "id": "q003",
+      "text": "실패는 끝이 아니라 다시 시작할 신호예요.",
+      "attribution": "익명",
+      "license": "public-domain"
+    },
+    {
+      "id": "q004",
+      "text": "몸과 마음은 서서히 회복되는 법이에요.",
+      "attribution": "익명",
+      "license": "public-domain"
+    },
+    {
+      "id": "q005",
+      "text": "한 걸음씩이면 충분해요.",
+      "attribution": "익명",
+      "license": "public-domain"
+    }
+  ]
+}
