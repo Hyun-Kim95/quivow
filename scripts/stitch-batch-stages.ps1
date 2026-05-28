@@ -1,29 +1,39 @@
-# Stitch CLI batch: 42 stage WebP assets → app/assets/stages/
-# Requires: stitch-design-cli, API key in ~/.cursor/mcp.json (do not commit)
-# SSOT: docs/design/stitch-screens.json f2ToxinDrain.heroes
+# Stitch CLI batch: 42 stage WebP -> app/assets/stages/
+# Fallback: dart run tool/generate_stage_assets.dart (procedural, no API)
 
 param(
     [int]$BatchSize = 7,
-    [string]$ExportDir = "docs/design/stitch-export/stages"
+    [string]$ExportDir = "docs/design/stitch-export/stages",
+    [switch]$ProceduralOnly
 )
 
 $ErrorActionPreference = "Stop"
 $projectRoot = Split-Path $PSScriptRoot -Parent
+$appDir = Join-Path $projectRoot "app"
+$appStages = Join-Path $appDir "assets/stages"
+New-Item -ItemType Directory -Force -Path (Join-Path $projectRoot $ExportDir), $appStages | Out-Null
 
-$appStages = Join-Path $projectRoot "app/assets/stages"
-New-Item -ItemType Directory -Force -Path $ExportDir, $appStages | Out-Null
+if ($ProceduralOnly) {
+    Push-Location $appDir
+    dart run tool/generate_stage_assets.dart
+    Pop-Location
+    Write-Host "Procedural 42 stages written to $appStages"
+    exit 0
+}
 
-Write-Host "Stitch batch: generate 42 stages (batch size $BatchSize)"
-Write-Host "Export: $ExportDir -> $appStages"
-Write-Host "After export, normalize to stage_00.webp .. stage_41.webp and run:"
-Write-Host "  dart run tool/create_stage_placeholders.dart  # only if placeholders needed"
+Write-Host "1) Procedural baseline (always runs)..."
+Push-Location $appDir
+dart run tool/generate_stage_assets.dart
+Pop-Location
 
+Write-Host "2) Stitch CLI batches (optional, requires stitch-design-cli + API key)..."
 for ($start = 0; $start -lt 42; $start += $BatchSize) {
     $end = [Math]::Min($start + $BatchSize - 1, 41)
     $p = [Math]::Round($start / 41, 3)
-    Write-Host "Batch indices $start..$end (progress ~$p)"
-    # Example (uncomment when stitch-design-cli is on PATH):
+    $fill = [Math]::Round((1 - $p) * 100)
+    Write-Host "  indices $start..$end toxin~${fill}%"
     # stitch-design-cli screen generate --prompt "..." --out $ExportDir
 }
 
-Write-Host "Done (template). Copy WebP files to $appStages with stage_NN.webp naming."
+Write-Host "Copy Stitch exports to $appStages as stage_NN.webp when available."
+Write-Host "SSOT anchors: docs/design/stitch-screens.json f2ToxinDrain.heroes"

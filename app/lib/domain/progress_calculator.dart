@@ -28,7 +28,7 @@ int stageAssetIndex(int logicalStageIndex) {
 String stageAssetPath(int logicalStageIndex) {
   final idx = stageAssetIndex(logicalStageIndex);
   final nn = idx.toString().padLeft(2, '0');
-  return 'assets/stages/stage_$nn.webp';
+  return 'assets/stages/stage_$nn.png';
 }
 
 int remainingDays(int storedElapsed, int targetDays) {

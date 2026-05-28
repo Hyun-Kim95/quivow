@@ -30,7 +30,7 @@ status: in-progress
 ## 3) Gate 2 (로컬 계약 + 상태 UI)
 
 - [x] `docs/api/local-data-contract.md` Gate 2 temp 반영
-- [ ] `requirements/screen-inventory.md` 상태 UI 확정
+- [x] `requirements/screen-inventory.md` 상태 UI 확정 (P1·P2 반영)
 - [x] U5 스택: **Flutter** (2026-05-22)
 - [x] Gate 2 temp: [`2026-05-22-gate2-defaults.md`](../decisions/2026-05-22-gate2-defaults.md) (U1~U11, 명언 출처, 위젯 Small/Large)
 - [x] `local-data-contract.md` §3.0·§4.2 stageIndex·widget 키
@@ -38,7 +38,7 @@ status: in-progress
 
 ## 4) 리스크/오픈 이슈
 
-- [ ] `decisions/2026-05-22-open-issues.md` 갱신
+- [x] `decisions/2026-05-22-open-issues.md` (temp 유지, P1·P2 구현 메모)
 - [ ] 담당/기한: `
 
 ## 5) 승인 기록
@@ -53,6 +53,6 @@ status: in-progress
 - [x] `flutter analyze` — error 0
 - [x] `flutter test` — domain + repository P0
 - [x] S0~S9 + 탭 Shell + F2·명언 출처·Drift·WidgetSnapshot 쓰기
-- [x] F2 에셋 42장 placeholder + `scripts/stitch-batch-stages.ps1` (Stitch 교체 대기)
+- [x] F2 에셋 42장 procedural PNG + `tool/generate_stage_assets.dart` / `scripts/stitch-batch-stages.ps1` (Stitch CLI 교체 가능)
 - [ ] 양 OS 실기기 수동: `docs/qa/test-plan-mvp.md` T1~T8 (릴리즈 전)
 - [x] Phase 4: `widget_bridge`·`NotificationService`·`app/docs/phase4-widgets.md` (네이티브 위젯 확장 대기)

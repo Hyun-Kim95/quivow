@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:quivow_app/core/constants.dart';
+import 'package:quivow_app/core/legal_links.dart';
 import 'package:quivow_app/core/providers/app_providers.dart';
 import 'package:quivow_app/core/theme/app_theme.dart';
+import 'package:quivow_app/features/legal/legal_document_screen.dart';
 import 'package:quivow_app/features/notifications/notification_service.dart';
 import 'package:quivow_app/widgets/quivow_buttons.dart';
 
@@ -19,7 +21,11 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     text: '술·담배·카페인 등 나에게 맞는 금주·금연 범위를 지킵니다.',
   );
   int _targetDays = QuivowConstants.defaultTargetDays;
+  bool _ageOk = false;
+  bool _disclaimerOk = false;
   bool _loading = false;
+
+  bool get _canStart => _ageOk && _disclaimerOk && !_loading;
 
   @override
   void dispose() {
@@ -27,7 +33,16 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
     super.dispose();
   }
 
+  void _openLegal(String title, String body) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => LegalDocumentScreen(title: title, body: body),
+      ),
+    );
+  }
+
   Future<void> _start({bool requestNotifications = false}) async {
+    if (!_canStart) return;
     setState(() => _loading = true);
     try {
       final repo = ref.read(challengeRepositoryProvider);
@@ -40,12 +55,13 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
         abstinenceDefinition: _definitionController.text.trim(),
       );
       await repo.setHasOnboarded(true);
+      ref.invalidate(challengeProgressProvider);
       if (!mounted) return;
       context.go('/home');
     } catch (e) {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('저장에 실패했어요. 다시 시도해 주세요. ($e)')),
+          SnackBar(content: Text('저장에 실패했어요. 다시 시도해 주세요.')),
         );
       }
     } finally {
@@ -59,7 +75,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
       appBar: AppBar(title: const Text('시작하기')),
       body: SafeArea(
         child: ListView(
-          padding: const EdgeInsets.all(24),
+          padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
           children: [
             Text(
               'Quivow',
@@ -83,7 +99,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               label: '$_targetDays일',
               onChanged: (v) => setState(() => _targetDays = v.round()),
             ),
-            Text('$_targetDays일', textAlign: TextAlign.center),
+            Center(child: Text('$_targetDays일')),
             const SizedBox(height: 16),
             TextField(
               controller: _definitionController,
@@ -93,15 +109,43 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                 border: OutlineInputBorder(),
               ),
             ),
-            const SizedBox(height: 32),
-            QuivowPrimaryButton(
-              label: _loading ? '저장 중…' : '챌린지 시작',
-              enabled: !_loading,
-              onPressed: () => _start(),
+            const SizedBox(height: 20),
+            CheckboxListTile(
+              value: _ageOk,
+              onChanged: (v) => setState(() => _ageOk = v ?? false),
+              title: const Text(LegalLinks.ageNotice),
+              controlAffinity: ListTileControlAffinity.leading,
+              contentPadding: EdgeInsets.zero,
+            ),
+            CheckboxListTile(
+              value: _disclaimerOk,
+              onChanged: (v) => setState(() => _disclaimerOk = v ?? false),
+              title: const Text('면책·앱 안내를 읽고 이해했어요.'),
+              subtitle: TextButton(
+                onPressed: () => _openLegal(
+                  LegalLinks.disclaimerTitle,
+                  LegalLinks.disclaimerBody,
+                ),
+                child: const Text('면책 전문 보기'),
+              ),
+              controlAffinity: ListTileControlAffinity.leading,
+              contentPadding: EdgeInsets.zero,
+            ),
+            const SizedBox(height: 24),
+            Semantics(
+              button: true,
+              label: '챌린지 시작',
+              child: QuivowPrimaryButton(
+                label: _loading ? '저장 중…' : '챌린지 시작',
+                enabled: _canStart,
+                onPressed: _canStart ? () => _start() : null,
+              ),
             ),
             const SizedBox(height: 12),
             OutlinedButton(
-              onPressed: _loading ? null : () => _start(requestNotifications: true),
+              onPressed: _loading || !_canStart
+                  ? null
+                  : () => _start(requestNotifications: true),
               child: const Text('알림 켜고 시작 (선택)'),
             ),
           ],

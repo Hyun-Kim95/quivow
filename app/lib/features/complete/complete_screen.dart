@@ -23,7 +23,11 @@ class CompleteScreen extends ConsumerWidget {
             padding: const EdgeInsets.all(24),
             child: Column(
               children: [
-                const Icon(Icons.celebration, size: 64, color: QuivowColors.primary),
+                const Icon(
+                  Icons.celebration,
+                  size: 64,
+                  color: QuivowColors.primary,
+                ),
                 const SizedBox(height: 16),
                 Text(
                   '축하해요!',
@@ -40,9 +44,18 @@ class CompleteScreen extends ConsumerWidget {
                 if (progress != null)
                   ToxinStageVisual(stageIndex: progress.stageIndex),
                 const Spacer(),
-                QuivowPrimaryButton(
-                  label: '홈으로',
+                Semantics(
+                  button: true,
+                  label: '새 챌린지 시작',
+                  child: QuivowPrimaryButton(
+                    label: '새 챌린지 시작',
+                    onPressed: () => context.push('/restart'),
+                  ),
+                ),
+                const SizedBox(height: 12),
+                OutlinedButton(
                   onPressed: () => context.go('/home'),
+                  child: const Text('홈으로'),
                 ),
               ],
             ),

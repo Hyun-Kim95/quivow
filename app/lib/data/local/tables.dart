@@ -25,6 +25,23 @@ class FailureEvents extends Table {
   Set<Column<Object>> get primaryKey => {id};
 }
 
+class DailyMoodNotes extends Table {
+  TextColumn get id => text()();
+  TextColumn get challengeId => text()();
+  DateTimeColumn get date => dateTime()();
+  TextColumn get note => text()();
+  DateTimeColumn get createdAt => dateTime()();
+  DateTimeColumn get updatedAt => dateTime()();
+
+  @override
+  Set<Column<Object>> get primaryKey => {id};
+
+  @override
+  List<Set<Column<Object>>> get uniqueKeys => [
+        {challengeId, date},
+      ];
+}
+
 @DataClassName('UserSettingsRow')
 class UserSettings extends Table {
   IntColumn get id => integer()();

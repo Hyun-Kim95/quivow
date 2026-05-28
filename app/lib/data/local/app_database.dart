@@ -6,12 +6,12 @@ import 'package:quivow_app/data/local/tables.dart';
 
 part 'app_database.g.dart';
 
-@DriftDatabase(tables: [Challenges, FailureEvents, UserSettings])
+@DriftDatabase(tables: [Challenges, FailureEvents, DailyMoodNotes, UserSettings])
 class AppDatabase extends _$AppDatabase {
   AppDatabase([QueryExecutor? executor]) : super(executor ?? _openConnection());
 
   @override
-  int get schemaVersion => 1;
+  int get schemaVersion => 2;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -26,6 +26,11 @@ class AppDatabase extends _$AppDatabase {
               hasOnboarded: false,
             ),
           );
+        },
+        onUpgrade: (m, from, to) async {
+          if (from < 2) {
+            await m.createTable(dailyMoodNotes);
+          }
         },
       );
 

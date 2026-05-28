@@ -14,7 +14,7 @@ void main() {
 
   test('stageAssetIndex clamps to 41', () {
     expect(stageAssetIndex(42), 41);
-    expect(stageAssetPath(42), 'assets/stages/stage_41.webp');
+    expect(stageAssetPath(42), 'assets/stages/stage_41.png');
   });
 
   test('elapsedDays from same day is 0', () {

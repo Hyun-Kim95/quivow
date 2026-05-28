@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:quivow_app/core/providers/app_providers.dart';
-import 'package:quivow_app/features/home/home_screen.dart';
 import 'package:quivow_app/widgets/quivow_buttons.dart';
 import 'package:quivow_app/widgets/quivow_card.dart';
 
@@ -75,7 +74,7 @@ class _RestartScreenState extends ConsumerState<RestartScreen> {
         abstinenceDefinition:
             '술·담배·카페인 등 나에게 맞는 금주·금연 범위를 지킵니다.',
       );
-      ref.invalidate(homeProgressProvider);
+      ref.invalidate(challengeProgressProvider);
       if (!mounted) return;
       context.go('/home');
     } catch (e) {

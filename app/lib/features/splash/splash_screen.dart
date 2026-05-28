@@ -13,6 +13,9 @@ class SplashScreen extends ConsumerStatefulWidget {
 }
 
 class _SplashScreenState extends ConsumerState<SplashScreen> {
+  String? _error;
+  int _retries = 0;
+
   @override
   void initState() {
     super.initState();
@@ -20,6 +23,9 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
   }
 
   Future<void> _route() async {
+    setState(() {
+      _error = null;
+    });
     try {
       await ref.read(appBootstrapProvider.future);
       if (!mounted) return;
@@ -41,11 +47,14 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
       }
       context.go('/home');
     } catch (_) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          const SnackBar(content: Text('데이터를 불러오지 못했어요. 다시 시도해 주세요.')),
-        );
-        context.go('/onboarding');
+      if (!mounted) return;
+      setState(() {
+        _retries++;
+        _error = '데이터를 불러오지 못했어요.';
+      });
+      if (_retries < 2) {
+        await Future<void>.delayed(const Duration(milliseconds: 600));
+        if (mounted) await _route();
       }
     }
   }
@@ -65,7 +74,24 @@ class _SplashScreenState extends ConsumerState<SplashScreen> {
                   ),
             ),
             const SizedBox(height: 24),
-            const CircularProgressIndicator(),
+            if (_error == null)
+              const CircularProgressIndicator()
+            else ...[
+              Text(_error!),
+              const SizedBox(height: 16),
+              FilledButton(
+                onPressed: () {
+                  _retries = 0;
+                  _route();
+                },
+                child: const Text('다시 시도'),
+              ),
+              const SizedBox(height: 8),
+              TextButton(
+                onPressed: () => context.go('/onboarding'),
+                child: const Text('온보딩으로'),
+              ),
+            ],
           ],
         ),
       ),

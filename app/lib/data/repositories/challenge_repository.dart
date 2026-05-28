@@ -1,10 +1,12 @@
 import 'package:drift/drift.dart';
+import 'package:flutter/foundation.dart';
 import 'package:quivow_app/core/constants.dart';
 import 'package:quivow_app/data/local/app_database.dart';
 import 'package:quivow_app/data/models/challenge_progress.dart';
 import 'package:quivow_app/domain/challenge_status.dart';
 import 'package:quivow_app/domain/progress_calculator.dart';
 import 'package:quivow_app/domain/restart_summary.dart' as restart_domain;
+import 'package:quivow_app/features/notifications/notification_service.dart';
 import 'package:quivow_app/widget_bridge/widget_snapshot.dart';
 import 'package:quivow_app/widget_bridge/widget_snapshot_writer.dart';
 import 'package:uuid/uuid.dart';
@@ -77,6 +79,39 @@ class ChallengeRepository {
     );
   }
 
+  /// T7: keep newest [startAt] active, mark others failed.
+  Future<void> repairDuplicateActive() async {
+    final actives = await (_db.select(_db.challenges)
+          ..where((t) => t.status.equals(ChallengeStatus.active.value))
+          ..orderBy([(t) => OrderingTerm.desc(t.startAt)]))
+        .get();
+    if (actives.length <= 1) return;
+    final keep = actives.first;
+    final now = DateTime.now();
+    for (final c in actives.skip(1)) {
+      await (_db.update(_db.challenges)..where((t) => t.id.equals(c.id))).write(
+        ChallengesCompanion(
+          status: Value(ChallengeStatus.failed.value),
+          endedAt: Value(now),
+        ),
+      );
+    }
+    await _writeSnapshot(keep, now);
+  }
+
+  /// Debug only: advance [lastCommittedElapsed] for active challenge.
+  Future<void> debugAdvanceDays(int days) async {
+    if (!kDebugMode) return;
+    assert(days > 0 && days <= 42);
+    final c = await getActiveChallenge();
+    if (c == null) return;
+    final next = (c.lastCommittedElapsed + days).clamp(0, c.targetDays);
+    await (_db.update(_db.challenges)..where((t) => t.id.equals(c.id))).write(
+      ChallengesCompanion(lastCommittedElapsed: Value(next)),
+    );
+    await refreshProgressOnForeground(DateTime.now());
+  }
+
   ChallengeProgress progressFor(Challenge c, DateTime now) {
     final status = ChallengeStatus.fromString(c.status);
     var stored = c.lastCommittedElapsed;
@@ -134,6 +169,7 @@ class ChallengeRepository {
             ..where((t) => t.id.equals(id)))
           .getSingle();
       await _writeSnapshot(row, now);
+      await syncNotificationsIfEnabled();
       return row;
     } catch (e) {
       throw StorageException('STORAGE_WRITE_FAILED', e);
@@ -180,6 +216,7 @@ class ChallengeRepository {
             ..where((t) => t.id.equals(challengeId)))
           .getSingle();
       await _writeSnapshot(updated, now);
+      await NotificationService.instance.cancelAll();
     } catch (e) {
       throw StorageException('STORAGE_WRITE_FAILED', e);
     }
@@ -208,11 +245,96 @@ class ChallengeRepository {
           ..where((t) => t.id.equals(c.id)))
         .getSingle();
     await _writeSnapshot(updated, now);
+    final updatedStatus = ChallengeStatus.fromString(updated.status);
+    if (updatedStatus == ChallengeStatus.completed) {
+      await NotificationService.instance.cancelAll();
+    } else {
+      await syncNotificationsIfEnabled();
+    }
   }
 
   Future<List<FailureEvent>> recentFailureEvents({int limit = 20}) async {
     return (_db.select(_db.failureEvents)
           ..orderBy([(t) => OrderingTerm.desc(t.at)])
+          ..limit(limit))
+        .get();
+  }
+
+  Future<void> upsertDailyMoodNote({
+    required String challengeId,
+    required DateTime date,
+    required String note,
+  }) async {
+    final normalizedDate = _normalizeLocalDate(date);
+    final trimmedNote = note.trim();
+    if (trimmedNote.length > QuivowConstants.dailyMoodNoteMaxLength) {
+      throw StorageException('VALIDATION_DAILY_MOOD_NOTE');
+    }
+    try {
+      if (trimmedNote.isEmpty) {
+        await (_db.delete(_db.dailyMoodNotes)
+              ..where(
+                (t) =>
+                    t.challengeId.equals(challengeId) &
+                    t.date.equals(normalizedDate),
+              ))
+            .go();
+        return;
+      }
+      final existing = await (_db.select(_db.dailyMoodNotes)
+            ..where(
+              (t) =>
+                  t.challengeId.equals(challengeId) &
+                  t.date.equals(normalizedDate),
+            ))
+          .getSingleOrNull();
+      final now = DateTime.now();
+      if (existing == null) {
+        await _db.into(_db.dailyMoodNotes).insert(
+              DailyMoodNotesCompanion.insert(
+                id: _uuid.v4(),
+                challengeId: challengeId,
+                date: normalizedDate,
+                note: trimmedNote,
+                createdAt: now,
+                updatedAt: now,
+              ),
+            );
+        return;
+      }
+      await (_db.update(_db.dailyMoodNotes)..where((t) => t.id.equals(existing.id)))
+          .write(
+        DailyMoodNotesCompanion(
+          note: Value(trimmedNote),
+          updatedAt: Value(now),
+        ),
+      );
+    } catch (e) {
+      throw StorageException('STORAGE_WRITE_FAILED', e);
+    }
+  }
+
+  Future<DailyMoodNote?> getDailyMoodNote({
+    required String challengeId,
+    required DateTime date,
+  }) async {
+    final normalizedDate = _normalizeLocalDate(date);
+    return (_db.select(_db.dailyMoodNotes)
+          ..where(
+            (t) =>
+                t.challengeId.equals(challengeId) &
+                t.date.equals(normalizedDate),
+          ))
+        .getSingleOrNull();
+  }
+
+  Future<List<DailyMoodNote>> listDailyMoodNotes({
+    required String challengeId,
+    int limit = 50,
+  }) async {
+    return (_db.select(_db.dailyMoodNotes)
+          ..where((t) => t.challengeId.equals(challengeId))
+          ..orderBy([(t) => OrderingTerm.desc(t.date)])
           ..limit(limit))
         .get();
   }
@@ -259,5 +381,15 @@ class ChallengeRepository {
       ChallengeStatus.failed => '다시 시작하기',
       ChallengeStatus.completed => '완료했어요',
     };
+  }
+
+  Future<void> syncNotificationsIfEnabled() async {
+    final settings = await getSettings();
+    if (!settings.notificationsEnabled) return;
+    await NotificationService.instance.scheduleDailyReminder();
+  }
+
+  DateTime _normalizeLocalDate(DateTime source) {
+    return DateTime(source.year, source.month, source.day);
   }
 }

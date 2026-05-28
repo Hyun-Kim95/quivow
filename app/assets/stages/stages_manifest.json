@@ -2,8 +2,9 @@
   "version": 1,
   "maxStage": 42,
   "indexBase": 0,
-  "pattern": "stage_{NN}.webp",
+  "pattern": "stage_{NN}.png",
   "nnRange": [0, 41],
-  "fallback": "stage_fallback.webp",
-  "note": "Run scripts/stitch-batch-stages.ps1 to replace placeholders with Stitch exports."
+  "fallback": "stage_fallback.png",
+  "source": "stitch_preferred_with_procedural_fallback",
+  "note": "Primary: Stitch export frames. Fallback: dart run tool/generate_stage_assets.dart"
 }

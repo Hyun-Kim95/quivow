@@ -94,3 +94,15 @@ prd_version: "0.4"
 
 - `legal/disclaimer-and-privacy-outline.md` 문구 앱 반영
 - 스토어 스크린샷 S2·S7
+
+## 7. P2 스모크 (구현 후 수동)
+
+| 항목 | 확인 |
+|------|------|
+| 접근성 | 주요 CTA `Semantics`·탭 라벨 |
+| 반응형 | 360dp ListView overflow 없음 |
+| S0 E-STOR-01 | 부트스트랩 실패 시 재시도 2회 + 버튼 |
+| 디버그 +N일 | 설정 개발자 메뉴(kDebugMode) |
+| 테마 | 설정 light/dark/system 전환 |
+
+**결과 메모:** (릴리즈 전 기입)

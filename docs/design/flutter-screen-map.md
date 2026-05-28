@@ -26,7 +26,9 @@ tags: [docs, design, flutter]
 | 구성 | 경로 |
 |------|------|
 | Tranquil Path 테마 | `core/theme/app_theme.dart` |
+| UI 기준선(간격/라운드/비율) | `core/ui_baseline.dart` |
 | F2 비주얼 | `widgets/toxin_stage_visual.dart` |
+| F2 에셋 정책(SSOT+폴백) | `assets/stages/stages_manifest.json`, `tool/generate_stage_assets.dart` |
 | 명언+출처 | `widgets/quote_card.dart` |
 | 탭 Shell | `features/shell/quivow_tab_shell.dart` |
 
